@@ -16,7 +16,30 @@ or a vector handed in by the caller (the "posterior memory").
 """
 import numpy as np
 cimport cython
-from libc.math cimport fabs, ldexp
+from libc.math cimport fabs, ldexp, copysign
+
+# The memory mix, compiled so that the compiler may not fuse the multiply and
+# the add into one rounded operation (used in ibm mode only, where every bit
+# has to agree with IBM's code; the Rust compiler never fuses).
+cdef extern from *:
+    """
+    #if defined(__GNUC__) && !defined(__clang__)
+    #pragma GCC push_options
+    #pragma GCC optimize ("fp-contract=off")
+    #endif
+    #if defined(__clang__)
+    #pragma clang fp contract(off)
+    #endif
+    static double dm_mix_strict(double g, double prior, double post) {
+        volatile double a = prior * (1.0 - g);
+        volatile double b = post * g;
+        return a + b;
+    }
+    #if defined(__GNUC__) && !defined(__clang__)
+    #pragma GCC pop_options
+    #endif
+    """
+    double dm_mix_strict(double g, double prior, double post) nogil
 
 
 cdef class DMem:
@@ -62,13 +85,18 @@ cdef class DMem:
             raise ValueError("a fault touches more than 64 checks")
 
     def run(self, syndrome, int max_iter, gamma=None, init_out=None,
-            double alpha=-1.0, bint count_osc=False):
+            double alpha=-1.0, bint count_osc=False, bint ibm=False):
         """One run.  Returns (converged, steps, guess, out, osc or None).
-        guess / out / osc are fresh numpy arrays."""
+        guess / out / osc are fresh numpy arrays.
+        ibm=True does the arithmetic exactly as IBM's relay-bp package does:
+        a message of exactly zero counts as positive (here: as negative, the
+        ldpc library's rule), and the messages back to the checks are built
+        from running sums in both directions (here: total minus own message).
+        Same method, but then the two give the same numbers bit for bit."""
         cdef int M = self.M, N = self.N, E = self.E
         cdef int i, j, e, k, t, arg, sgn, par, ok = 0, h, steps = 0
         cdef double x, ax, m1, m2, a, lam, tot, mag
-        cdef bint use_g = gamma is not None
+        cdef bint use_g = gamma is not None, neg
         cdef double[::1] llr0 = self.llr0, c2v = self.c2v, v2c = self.v2c
         cdef double[::1] out = self.out, gam = self.gam
         cdef int[::1] rptr = self.rptr, ecol = self.ecol, cptr = self.cptr
@@ -117,7 +145,11 @@ cdef class DMem:
                     for e in range(rptr[i], rptr[i + 1]):
                         x = v2c[e]
                         ax = fabs(x)
-                        if x <= 0:
+                        if ibm:
+                            neg = copysign(1.0, x) < 0
+                        else:
+                            neg = x <= 0
+                        if neg:
                             sgn ^= 1
                         if ax < m1:
                             m2 = m1
@@ -126,24 +158,44 @@ cdef class DMem:
                         elif ax < m2:
                             m2 = ax
                     for e in range(rptr[i], rptr[i + 1]):
-                        mag = m2 if e == arg else m1
-                        if (v2c[e] <= 0) != (sgn == 1):
-                            c2v[e] = -a * mag
+                        if ibm:
+                            mag = m2 if fabs(v2c[e]) == m1 else m1
+                            neg = copysign(1.0, v2c[e]) < 0
+                        else:
+                            mag = m2 if e == arg else m1
+                            neg = v2c[e] <= 0
+                        if neg != (sgn == 1):
+                            c2v[e] = -(a * mag)
                         else:
                             c2v[e] = a * mag
                 # faults: memory, total, messages back, guess
                 for j in range(N):
                     if use_g:
-                        lam = (1.0 - gam[j]) * llr0[j] + gam[j] * out[j]
+                        if ibm:
+                            lam = dm_mix_strict(gam[j], llr0[j], out[j])
+                        else:
+                            lam = (1.0 - gam[j]) * llr0[j] + gam[j] * out[j]
                     else:
                         lam = llr0[j]
                     tot = lam
-                    for k in range(cptr[j], cptr[j + 1]):
-                        tot = tot + c2v[cedge[k]]
-                    out[j] = tot
-                    for k in range(cptr[j], cptr[j + 1]):
-                        e = cedge[k]
-                        v2c[e] = tot - c2v[e]
+                    if ibm:
+                        for k in range(cptr[j], cptr[j + 1]):
+                            e = cedge[k]
+                            v2c[e] = tot
+                            tot = tot + c2v[e]
+                        out[j] = tot
+                        x = 0.0
+                        for k in range(cptr[j + 1] - 1, cptr[j] - 1, -1):
+                            e = cedge[k]
+                            v2c[e] = v2c[e] + x
+                            x = x + c2v[e]
+                    else:
+                        for k in range(cptr[j], cptr[j + 1]):
+                            tot = tot + c2v[cedge[k]]
+                        out[j] = tot
+                        for k in range(cptr[j], cptr[j + 1]):
+                            e = cedge[k]
+                            v2c[e] = tot - c2v[e]
                     h = 1 if tot <= 0 else 0
                     if count_osc and h != hard[j]:
                         osc[j] += 1

@@ -81,22 +81,25 @@ class Dec:
         return self.P.cls_of(np.flatnonzero(g))
 
     # ---- Relay-BP -----------------------------------------------------------
-    def relay(self, s, rng, S=5, legs=601, T0=80, Tr=60, alpha=1.0):
+    def relay(self, s, rng, S=5, legs=601, T0=80, Tr=60, alpha=1.0, gammas=None, ibm=False):
         """Returns (answers, steps, legs_used); answers = [(leg, guess)] in
         the order found (answers[0] is what Relay-BP with S=1 returns).
         The paper uses 301 legs for S=1 and 601 legs for S=5; its message
-        formula has no scaling (alpha=1); alpha<=0 gives 1-2^-t instead."""
+        formula has no scaling (alpha=1); alpha<=0 gives 1-2^-t instead.
+        gammas: optional array (legs x faults) of memory strengths to use in
+        place of random ones (row j for leg j); ibm: do the arithmetic in the
+        order of IBM's relay-bp package (both used by check_relay_official.py)."""
         eng, N = self.eng, self.N
         lo, hi = RELAY_RANGE.get(self.P.code, RELAY_RANGE["144"])
         sols = []
-        ok, st, g, out, _ = eng.run(s, T0, gamma=np.full(N, G0), alpha=alpha)
+        ok, st, g, out, _ = eng.run(s, T0, gamma=np.full(N, G0), alpha=alpha, ibm=ibm)
         steps = st
         if ok:
             sols.append((0, g))
         leg = 1
         while len(sols) < S and leg < legs:
-            ok, st, g, out, _ = eng.run(s, Tr, gamma=rng.uniform(lo, hi, N), init_out=out,
-                                        alpha=alpha)
+            gam = rng.uniform(lo, hi, N) if gammas is None else gammas[leg]
+            ok, st, g, out, _ = eng.run(s, Tr, gamma=gam, init_out=out, alpha=alpha, ibm=ibm)
             steps += st
             if ok:
                 sols.append((leg, g))

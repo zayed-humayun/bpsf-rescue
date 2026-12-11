@@ -1,0 +1,5 @@
+288 code, p=0.004, 2000 shots (fresh shots, seed 12), official relay-bp 0.3.0, 704 s on 2 processes
+  no scaling, first answer, 301 legs: official 0 failures [no answer 0; mean steps 115] | re-build 0 failures | both fail 0, only official 0, only re-build 0
+  no scaling, cheapest of 5, 601 legs: official 0 failures [no answer 0; mean steps 255] | re-build 0 failures | both fail 0, only official 0, only re-build 0
+  scaling 1-2^-t, first answer, 301 legs: official 1 failures [no answer 1; mean steps 122] | re-build 0 failures | both fail 0, only official 1, only re-build 0
+  scaling 1-2^-t, cheapest of 5, 601 legs: official 0 failures [no answer 0; mean steps 254] | re-build 0 failures | both fail 0, only official 0, only re-build 0

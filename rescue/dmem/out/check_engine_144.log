@@ -1,0 +1,4 @@
+matrix (936, 8784) edges 30672
+alpha=0.0: mine converged 181/200; agree with ldpc on 197/200 shots (step count differs on 1); 0.497 ms per step incl. ldpc
+alpha=0.9: mine converged 172/200; agree with ldpc on 199/200 shots (step count differs on 1); 0.503 ms per step incl. ldpc
+memory runs: 3/3 identical to the slow numpy version

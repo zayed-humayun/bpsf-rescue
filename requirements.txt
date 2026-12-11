@@ -6,5 +6,7 @@ ldpc==2.4.1
 Cython==3.3.2
 setuptools
 matplotlib
+# IBM's Relay-BP, the baseline in the tables (rescue/dmem/check_relay_official.py)
+relay-bp==0.3.0
 # optional, only for the authors' GPU decoding path:
 # cudaq-qec
