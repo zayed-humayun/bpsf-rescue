@@ -1,0 +1,44 @@
+code 108, p=0.003, seed 1: 134 no-answer shots. True faults per shot: median 30; faults with at least one vote: median 300 of 5508; true faults with NO vote: median 2, none in 34 shots
+
+BP-OSD's order (first attempt's beliefs): true faults missing from the chosen columns
+  missing    shots   right after all singles
+  0              0                         0
+  1              2                         2
+  2              7                         7
+  3 or more    125                        74
+  position in the order of the LAST true fault: median 2620
+  wrong answers after all singles: 51; of these the answer is cheaper than the true faults in 1, dearer in 50
+  right answers: 83; cheaper than the true faults in 11, same cost in 2, dearer in 70
+
+vote order: true faults missing from the chosen columns
+  missing    shots   right after all singles
+  0              2                         2
+  1              8                         8
+  2             20                        20
+  3 or more    104                        87
+  position in the order of the LAST true fault: median 723
+  wrong answers after all singles: 17; of these the answer is cheaper than the true faults in 2, dearer in 15
+  right answers: 117; cheaper than the true faults in 44, same cost in 8, dearer in 65
+
+code 144, p=0.003, seed 1: 40 no-answer shots. True faults per shot: median 45; faults with at least one vote: median 374 of 8784; true faults with NO vote: median 2, none in 6 shots
+
+BP-OSD's order (first attempt's beliefs): true faults missing from the chosen columns
+  missing    shots   right after all singles
+  0              0                         0
+  1              0                         0
+  2              1                         1
+  3 or more     39                        26
+  position in the order of the LAST true fault: median 7054
+  wrong answers after all singles: 13; of these the answer is cheaper than the true faults in 0, dearer in 13
+  right answers: 27; cheaper than the true faults in 2, same cost in 1, dearer in 24
+
+vote order: true faults missing from the chosen columns
+  missing    shots   right after all singles
+  0              0                         0
+  1              0                         0
+  2              1                         1
+  3 or more     39                        33
+  position in the order of the LAST true fault: median 2832
+  wrong answers after all singles: 6; of these the answer is cheaper than the true faults in 0, dearer in 6
+  right answers: 34; cheaper than the true faults in 11, same cost in 1, dearer in 22
+

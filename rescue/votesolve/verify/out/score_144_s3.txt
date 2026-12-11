@@ -1,0 +1,25 @@
+
+=== 144 p=0.003, 40,000 shots, seed 3 (LEAN record: fail_mincost not available) ===
+repository BP-SF: 113 failures; hard shots 4994; no-answer shots 100 (0.250% of shots); pass A done on 100, pass B on 0
+checks: flip sets regenerated identically on 100/100; retries that converged on regeneration: 0; developer's solver gives the same answer on 96/100 (same class 100)
+
+WHOLE DECODER, repository rule on untouched shots; no-answer shots handled by:
+  right   91/100  vote + all singles                     22 failures vs repo BP-SF    113  (-80.5%)  fixed 91, broken 0, p = 8.08e-28
+  right   67/100  vote plain                             46 failures vs repo BP-SF    113  (-59.3%)  fixed 67, broken 0, p = 1.36e-20
+  right   83/100  vote (first 20 retries) + all singles     30 failures vs repo BP-SF    113  (-73.5%)  fixed 83, broken 0, p = 2.07e-25
+  right   53/100  OSD-0, first attempt's beliefs         60 failures vs repo BP-SF    113  (-46.9%)  fixed 53, broken 0, p = 2.22e-16
+  right   77/100  OSD + all singles, first attempt's beliefs     36 failures vs repo BP-SF    113  (-68.1%)  fixed 77, broken 0, p = 1.32e-23
+  head to head (same shots):
+                  idea vs vote plain                     22 failures vs it     46  (-52.2%)  fixed 24, broken 0, p = 1.19e-07
+                  idea vs vote (first 20 retries) + all singles     22 failures vs it     30  (-26.7%)  fixed 10, broken 2, p = 0.0386
+                  idea vs OSD-0, first attempt's beliefs     22 failures vs it     60  (-63.3%)  fixed 38, broken 0, p = 7.28e-12
+                  idea vs OSD + all singles, first attempt's beliefs     22 failures vs it     36  (-38.9%)  fixed 16, broken 2, p = 0.00131
+  idea's wrong answers: 9; of these 0 cost LESS than the true faults (analysis only)
+  solve: matrix 936 x 8784; columns looked at median 7924 (min 4809, max 8357); candidates 7854; my solve+search median 234 ms; BP in the same process 0.498 ms per step -> solve = 471 BP steps
+  faults with a vote: median 362; switched column position: median 235, plain answer kept on 5 shots
+144 p=0.003 seed 3: 100 no-answer shots; idea right 91, ldpc BP1000 + OSD-CS10 right 76
+    whole decoder: BP-SF then ldpc BP1000 + OSD-CS10      37 failures vs repo BP-SF    113  (-67.3%)  fixed 76, broken 0, p = 2.65e-23
+    head to head:  idea                                   22 failures vs ldpc BP1000 + OSD-CS10     37  (-40.5%)  fixed 20, broken 5, p = 0.00408
+144 p=0.003 seed 3: 100 no-answer shots; idea right 91, ldpc BP100 + OSD-CS10 right 78
+    whole decoder: BP-SF then ldpc BP100 + OSD-CS10       35 failures vs repo BP-SF    113  (-69.0%)  fixed 78, broken 0, p = 6.62e-24
+    head to head:  idea                                   22 failures vs ldpc BP100 + OSD-CS10     35  (-37.1%)  fixed 15, broken 2, p = 0.00235

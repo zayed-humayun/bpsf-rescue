@@ -1,0 +1,22 @@
+
+=== 72 p=0.003, 150,000 shots, seed 2 ===
+repository BP-SF: 2608 failures; hard shots 7173; no-answer shots 334 (0.223% of shots); pass A done on 334, pass B on 0
+checks: flip sets regenerated identically on 334/334; retries that converged on regeneration: 0; developer's solver gives the same answer on 329/334 (same class 332)
+
+WHOLE DECODER, repository rule on untouched shots; no-answer shots handled by:
+  right  173/334  vote + all singles                   2435 failures vs repo BP-SF   2608  (-6.6%)  fixed 173, broken 0, p = 1.67e-52
+  right  117/334  vote plain                           2491 failures vs repo BP-SF   2608  (-4.5%)  fixed 117, broken 0, p = 1.2e-35
+  right  173/334  vote (first 20 retries) + all singles   2435 failures vs repo BP-SF   2608  (-6.6%)  fixed 173, broken 0, p = 1.67e-52
+  right   70/334  OSD-0, first attempt's beliefs       2538 failures vs repo BP-SF   2608  (-2.7%)  fixed 70, broken 0, p = 1.69e-21
+  right  114/334  OSD + all singles, first attempt's beliefs   2494 failures vs repo BP-SF   2608  (-4.4%)  fixed 114, broken 0, p = 9.63e-35
+  lowest-cost rule on untouched shots:
+                  vote + all singles [lowcost elsewhere]   2168 failures vs repo BP-SF   2608  (-16.9%)  fixed 583, broken 143, p = 7.72e-64
+                  vote + all singles [lowcost elsewhere]   2168 failures vs lowcost BP-SF   2341  (-7.4%)  fixed 173, broken 0, p = 1.67e-52
+  head to head (same shots):
+                  idea vs vote plain                   2435 failures vs it   2491  (-2.2%)  fixed 71, broken 15, p = 7.08e-10
+                  idea vs vote (first 20 retries) + all singles   2435 failures vs it   2435  (+0.0%)  fixed 0, broken 0, p = 1
+                  idea vs OSD-0, first attempt's beliefs   2435 failures vs it   2538  (-4.1%)  fixed 119, broken 16, p = 1.22e-20
+                  idea vs OSD + all singles, first attempt's beliefs   2435 failures vs it   2494  (-2.4%)  fixed 84, broken 25, p = 1.22e-08
+  idea's wrong answers: 161; of these 58 cost LESS than the true faults (analysis only)
+  solve: matrix 252 x 2232; columns looked at median 1928 (min 1080, max 2070); candidates 1986; my solve+search median 55 ms; BP in the same process 0.174 ms per step -> solve = 315 BP steps
+  faults with a vote: median 101; switched column position: median 166, plain answer kept on 18 shots

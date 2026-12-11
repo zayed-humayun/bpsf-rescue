@@ -1,0 +1,147 @@
+=== 72 p=0.002, 300,000 shots: BP-SF fails 969 (repository rule), 854 (lowest cost), 690 (perfect picker). No-answer shots: 38; failed guesses per shot: 21
+unsatisfied checks: best failed guess median 6.0 | typical failed guess median 12.0 | first attempt median 12.0
+chains stored: limit 100: up to 3 rounds, limit 20: up to 5 rounds
+
+--- 1. Reproduction of the scout (step limit 100, pick lowest cost) ---
+finish best   1 failed guesses, 1 round(s):   10 answered    4 right   6 wrong | per no-answer shot:    1.0 runs       80 steps, longest chain    80
+finish best   5 failed guesses, 1 round(s):   25 answered    9 right  16 wrong | per no-answer shot:    5.0 runs      405 steps, longest chain    98
+finish best  20 failed guesses, 1 round(s):   36 answered   13 right  23 wrong | per no-answer shot:   20.0 runs     1747 steps, longest chain   100
+finish best all failed guesses, 1 round(s):   36 answered   13 right  23 wrong | per no-answer shot:   21.0 runs     1847 steps, longest chain   100
+finish best   1 failed guesses, 3 round(s):   23 answered    5 right  18 wrong | per no-answer shot:    2.1 runs      163 steps, longest chain   163
+finish best   5 failed guesses, 3 round(s):   37 answered   13 right  24 wrong | per no-answer shot:   11.1 runs      909 steps, longest chain   289
+finish best  20 failed guesses, 3 round(s):   38 answered   14 right  24 wrong | per no-answer shot:   48.8 runs     4173 steps, longest chain   300
+finish best all failed guesses, 3 round(s):   38 answered   14 right  24 wrong | per no-answer shot:   51.6 runs     4432 steps, longest chain   300
+finish best 20 incl. ties (the scout's rule), 1 round(s): 36 answered 13 right
+finish best 20 incl. ties (the scout's rule), 3 round(s): 38 answered 14 right
+finish the first attempt only, 1 round :    4 answered    2 right   2 wrong | per no-answer shot:    1.0 runs       90 steps, longest chain    90
+finish the first attempt only, 3 rounds:   14 answered    2 right  12 wrong | per no-answer shot:    2.5 runs      225 steps, longest chain   225
+
+--- 2a. Rounds x step limit (all failed guesses, pick lowest cost) ---
+limit 100,  1 rounds:   36 answered   13 right  23 wrong | per no-answer shot:   21.0 runs     1847 steps, longest chain   100
+limit 100,  2 rounds:   38 answered   15 right  23 wrong | per no-answer shot:   38.4 runs     3299 steps, longest chain   200
+limit 100,  3 rounds:   38 answered   14 right  24 wrong | per no-answer shot:   51.6 runs     4432 steps, longest chain   300
+limit  20,  1 rounds:   31 answered   12 right  19 wrong | per no-answer shot:   21.0 runs      394 steps, longest chain    20
+limit  20,  2 rounds:   38 answered   15 right  23 wrong | per no-answer shot:   39.6 runs      733 steps, longest chain    40
+limit  20,  3 rounds:   38 answered   17 right  21 wrong | per no-answer shot:   55.0 runs     1009 steps, longest chain    60
+limit  20,  5 rounds:   38 answered   18 right  20 wrong | per no-answer shot:   77.1 runs     1400 steps, longest chain   100
+
+--- 2b. How many failed guesses to finish (ranked by unsatisfied checks) ---
+limit 100,  3 rounds, best   1:   23 answered    5 right  18 wrong | per no-answer shot:    2.1 runs      163 steps, longest chain   163
+limit 100,  3 rounds, best   5:   37 answered   13 right  24 wrong | per no-answer shot:   11.1 runs      909 steps, longest chain   289
+limit 100,  3 rounds, best  20:   38 answered   14 right  24 wrong | per no-answer shot:   48.8 runs     4173 steps, longest chain   300
+limit 100,  3 rounds, best all:   38 answered   14 right  24 wrong | per no-answer shot:   51.6 runs     4432 steps, longest chain   300
+limit 100,  3 rounds, first  5 in list order:   37 answered   12 right  25 wrong | per no-answer shot:   12.8 runs     1127 steps, longest chain   299
+limit 100,  3 rounds, first 20 in list order:   38 answered   14 right  24 wrong | per no-answer shot:   49.2 runs     4220 steps, longest chain   300
+limit  20,  5 rounds, best   1:   21 answered    8 right  13 wrong | per no-answer shot:    2.7 runs       47 steps, longest chain    47
+limit  20,  5 rounds, best   5:   36 answered   15 right  21 wrong | per no-answer shot:   16.1 runs      281 steps, longest chain    89
+limit  20,  5 rounds, best  20:   38 answered   18 right  20 wrong | per no-answer shot:   72.7 runs     1318 steps, longest chain   100
+limit  20,  5 rounds, best all:   38 answered   18 right  20 wrong | per no-answer shot:   77.1 runs     1400 steps, longest chain   100
+limit  20,  5 rounds, first  5 in list order:   35 answered   10 right  25 wrong | per no-answer shot:   19.6 runs      362 steps, longest chain    99
+limit  20,  5 rounds, first 20 in list order:   38 answered   18 right  20 wrong | per no-answer shot:   73.4 runs     1335 steps, longest chain   100
+
+--- 2c. Step limit of a residual run, ONE round (read off the limit-100 run:
+        a run that converges within t steps is the same for every limit >= t) ---
+limit  10, 1 round:   29 answered   11 right  18 wrong |     202 steps per no-answer shot
+limit  20, 1 round:   31 answered   12 right  19 wrong |     394 steps per no-answer shot
+limit  30, 1 round:   34 answered   12 right  22 wrong |     582 steps per no-answer shot
+limit  50, 1 round:   34 answered   12 right  22 wrong |     949 steps per no-answer shot
+limit 100, 1 round:   36 answered   13 right  23 wrong |    1847 steps per no-answer shot
+steps of a residual run that converges in round 1: median 13, 90% within 67, max 98
+share of a shot's failed guesses that finish: 1 round mean 0.157, 3 rounds mean 0.464
+chains that stop early because the leftover syndrome repeats (limit 100): 0.05
+
+--- 2d. How to pick among finished answers ---
+limit 100,  3 rounds, lowest cost                           :   38 answered   14 right  24 wrong
+limit 100,  3 rounds, first round with an answer, then cost :   38 answered   14 right  24 wrong
+limit 100,  3 rounds, fewest rounds                         :   38 answered   15 right  23 wrong
+limit 100,  3 rounds, first to finish (fewest steps)        :   38 answered   15 right  23 wrong
+limit 100,  3 rounds, guess with fewest unsatisfied checks  :   38 answered   10 right  28 wrong
+limit 100,  3 rounds, most common class                     :   38 answered   15 right  23 wrong
+limit 100,  3 rounds, class with largest summed probability :   38 answered   14 right  24 wrong
+limit 100,  3 rounds, PERFECT PICKER (bound, uses truth)    :                 29 right
+limit  20,  5 rounds, lowest cost                           :   38 answered   18 right  20 wrong
+limit  20,  5 rounds, first round with an answer, then cost :   38 answered   15 right  23 wrong
+limit  20,  5 rounds, fewest rounds                         :   38 answered   13 right  25 wrong
+limit  20,  5 rounds, first to finish (fewest steps)        :   38 answered   13 right  25 wrong
+limit  20,  5 rounds, guess with fewest unsatisfied checks  :   38 answered   12 right  26 wrong
+limit  20,  5 rounds, most common class                     :   38 answered   16 right  22 wrong
+limit  20,  5 rounds, class with largest summed probability :   38 answered   18 right  20 wrong
+limit  20,  5 rounds, PERFECT PICKER (bound, uses truth)    :                 26 right
+both configurations pooled, lowest cost                :   38 answered   16 right  22 wrong
+both configurations pooled, most common class          :   38 answered   14 right  24 wrong
+both configurations pooled, class with largest summed probability:   38 answered   16 right  22 wrong
+both configurations pooled, PERFECT PICKER (bound)     :                 29 right
+
+--- 5. The wrong answers (limit 100, 3 rounds, all failed guesses, lowest cost) ---
+limit 100, 3 rounds: distinct finished answers per answered shot: median 10, mean 9.7
+limit 100, 3 rounds: 38 answered, 14 right, 24 wrong; right class present among the finished answers in 29 (of the 24 wrong picks, 15 had the right class available)
+   of the 24 wrong picks, 4 cost LESS than the true error (no lowest-cost decoder could get those right); of the 14 right picks, 0 cost less than the true error
+   feature of the picked answer                 median right median wrong    AUC
+   cost margin to the best other class                 18.94         7.97   0.81
+   share of finished answers in its class               0.51         0.20   0.76
+   number of finished answers in its class              5.00         1.50   0.75
+   number of finished answers                          10.50        10.00   0.55
+   number of distinct classes (fewer = better)          4.50         7.00   0.72
+   cost of the answer (lower = better)                 85.38        85.49   0.57
+   rounds needed (fewer = better)                       1.00         1.00   0.50
+   BP steps of its chain (fewer = better)              12.00        29.00   0.58
+   unsatisfied checks of its guess (fewer)              8.50        11.00   0.64
+   fewest unsatisfied checks in the shot                5.00         6.00   0.62
+   all finished answers agree on the class: 1 shots, 1 right, 0 wrong | more than one class: 37 shots, 13 right, 24 wrong
+   keep only answers with margin >= 1  :   35 kept,   14 right,  21 wrong (dropped: 0 right, 3 wrong)
+   keep only answers with margin >= 2  :   34 kept,   14 right,  20 wrong (dropped: 0 right, 4 wrong)
+   keep only answers with margin >= 5  :   28 kept,   13 right,  15 wrong (dropped: 1 right, 9 wrong)
+   keep only answers with margin >= 10 :   22 kept,   12 right,  10 wrong (dropped: 2 right, 14 wrong)
+   keep only answers with votes >= 2  :   23 kept,   11 right,  12 wrong (dropped: 3 right, 12 wrong)
+   keep only answers with votes >= 3  :   18 kept,   11 right,   7 wrong (dropped: 3 right, 17 wrong)
+   keep only answers with votes >= 5  :   12 kept,    8 right,   4 wrong (dropped: 6 right, 20 wrong)
+   keep only answers with nans >= 2  :   38 kept,   14 right,  24 wrong (dropped: 0 right, 0 wrong)
+   keep only answers with nans >= 3  :   38 kept,   14 right,  24 wrong (dropped: 0 right, 0 wrong)
+   keep only answers with nans >= 5  :   37 kept,   14 right,  23 wrong (dropped: 0 right, 1 wrong)
+   keep only answers with nans >= 10 :   21 kept,    8 right,  13 wrong (dropped: 6 right, 11 wrong)
+limit 20, 5 rounds: distinct finished answers per answered shot: median 11, mean 10.8
+limit 20, 5 rounds: 38 answered, 18 right, 20 wrong; right class present among the finished answers in 26 (of the 20 wrong picks, 8 had the right class available)
+   of the 20 wrong picks, 2 cost LESS than the true error (no lowest-cost decoder could get those right); of the 18 right picks, 0 cost less than the true error
+   feature of the picked answer                 median right median wrong    AUC
+   cost margin to the best other class                 24.12         8.56   0.78
+   share of finished answers in its class               0.35         0.15   0.75
+   number of finished answers in its class              3.00         1.50   0.72
+   number of finished answers                          11.00        11.00   0.53
+   number of distinct classes (fewer = better)          6.00         8.00   0.73
+   cost of the answer (lower = better)                 84.58        87.72   0.59
+   rounds needed (fewer = better)                       2.00         1.00   0.34
+   BP steps of its chain (fewer = better)              23.00         9.00   0.39
+   unsatisfied checks of its guess (fewer)              8.00        10.50   0.65
+   fewest unsatisfied checks in the shot                5.50         6.00   0.56
+   all finished answers agree on the class: 1 shots, 1 right, 0 wrong | more than one class: 37 shots, 17 right, 20 wrong
+   keep only answers with margin >= 1  :   36 kept,   18 right,  18 wrong (dropped: 0 right, 2 wrong)
+   keep only answers with margin >= 2  :   35 kept,   18 right,  17 wrong (dropped: 0 right, 3 wrong)
+   keep only answers with margin >= 5  :   30 kept,   17 right,  13 wrong (dropped: 1 right, 7 wrong)
+   keep only answers with margin >= 10 :   24 kept,   15 right,   9 wrong (dropped: 3 right, 11 wrong)
+   keep only answers with votes >= 2  :   25 kept,   15 right,  10 wrong (dropped: 3 right, 10 wrong)
+   keep only answers with votes >= 3  :   13 kept,    9 right,   4 wrong (dropped: 9 right, 16 wrong)
+   keep only answers with votes >= 5  :    9 kept,    6 right,   3 wrong (dropped: 12 right, 17 wrong)
+   keep only answers with nans >= 2  :   38 kept,   18 right,  20 wrong (dropped: 0 right, 0 wrong)
+   keep only answers with nans >= 3  :   37 kept,   17 right,  20 wrong (dropped: 1 right, 0 wrong)
+   keep only answers with nans >= 5  :   36 kept,   16 right,  20 wrong (dropped: 2 right, 0 wrong)
+   keep only answers with nans >= 10 :   27 kept,   13 right,  14 wrong (dropped: 5 right, 6 wrong)
+
+--- Whole decoder with the rescue added (all shots) ---
+FINISH all/L100/R1/cost + repository rule           956 failures vs BP-SF    969  (-1.3%)  fixed 13, broken 0, p = 0.000244
+FINISH all/L100/R1/cost + lowest cost               841 failures vs BP-SF    969  (-13.2%)  fixed 169, broken 41, p = 1.18e-19
+      extra work per shot over ALL shots: 0.003 runs, 0.2 steps (BP-SF itself: 1.21 runs, 19 steps)
+FINISH all/L100/R3/cost + repository rule           955 failures vs BP-SF    969  (-1.4%)  fixed 14, broken 0, p = 0.000122
+FINISH all/L100/R3/cost + lowest cost               840 failures vs BP-SF    969  (-13.3%)  fixed 170, broken 41, p = 7.33e-20
+      extra work per shot over ALL shots: 0.007 runs, 0.6 steps (BP-SF itself: 1.21 runs, 19 steps)
+FINISH all/L100/R3/stage + repository rule          955 failures vs BP-SF    969  (-1.4%)  fixed 14, broken 0, p = 0.000122
+FINISH all/L100/R3/stage + lowest cost              840 failures vs BP-SF    969  (-13.3%)  fixed 170, broken 41, p = 7.33e-20
+      extra work per shot over ALL shots: 0.003 runs, 0.2 steps (BP-SF itself: 1.21 runs, 19 steps)
+FINISH 20/L100/R3/cost + repository rule            955 failures vs BP-SF    969  (-1.4%)  fixed 14, broken 0, p = 0.000122
+FINISH 20/L100/R3/cost + lowest cost                840 failures vs BP-SF    969  (-13.3%)  fixed 170, broken 41, p = 7.33e-20
+      extra work per shot over ALL shots: 0.006 runs, 0.5 steps (BP-SF itself: 1.21 runs, 19 steps)
+FINISH all/L20/R3/cost + repository rule            952 failures vs BP-SF    969  (-1.8%)  fixed 17, broken 0, p = 1.53e-05
+FINISH all/L20/R3/cost + lowest cost                837 failures vs BP-SF    969  (-13.6%)  fixed 173, broken 41, p = 1.73e-20
+      extra work per shot over ALL shots: 0.007 runs, 0.1 steps (BP-SF itself: 1.21 runs, 19 steps)
+FINISH all/L20/R5/cost + repository rule            951 failures vs BP-SF    969  (-1.9%)  fixed 18, broken 0, p = 7.63e-06
+FINISH all/L20/R5/cost + lowest cost                836 failures vs BP-SF    969  (-13.7%)  fixed 174, broken 41, p = 1.07e-20
+      extra work per shot over ALL shots: 0.010 runs, 0.2 steps (BP-SF itself: 1.21 runs, 19 steps)

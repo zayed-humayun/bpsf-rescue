@@ -1,0 +1,26 @@
+=== 144 p=0.003 seed 3: record set of 40,000 shots (LEAN); scored on shots 0..39999 (40,000 shots); no-answer shots there: 100; failed guesses per shot: 101
+unsatisfied checks: best failed guess median 5.0, typical failed guess median 20.0
+BP-SF on these shots: 113 failures (repository rule); hard shots 4994
+BP-SF serial-machine work (stop at the first converged retry): 128.2 steps per shot
+
+--- whole decoder (all scored shots), rescue only on no-answer shots; lowest-cost finished answer ---
+FINISH all 101 guesses, L100, 3 rounds (headline): answered 92, right 85, wrong 7 of 100 | extra per shot (all shots): +0.731 runs, +71.6 steps, mean wait +0.75 | per no-answer shot: 292 runs, 28632 steps, longest chain mean 300, max 300
+   SAFEST (repository BP-SF + rescue L100, 3 rounds (headline))        28 failures vs repository BP-SF    113  (-75.2%)  fixed 85, broken 0, p = 5.17e-26
+FINISH all 101 guesses, L100, 1 round: answered 73, right 69, wrong 4 of 100 | extra per shot (all shots): +0.253 runs, +24.7 steps, mean wait +0.25 | per no-answer shot: 101 runs, 9898 steps, longest chain mean 100, max 100
+   SAFEST (repository BP-SF + rescue L100, 1 round)                    44 failures vs repository BP-SF    113  (-61.1%)  fixed 69, broken 0, p = 3.39e-21
+FINISH all 101 guesses, L100, 2 rounds: answered 88, right 83, wrong 5 of 100 | extra per shot (all shots): +0.497 runs, +48.6 steps, mean wait +0.50 | per no-answer shot: 199 runs, 19449 steps, longest chain mean 200, max 200
+   SAFEST (repository BP-SF + rescue L100, 2 rounds)                   30 failures vs repository BP-SF    113  (-73.5%)  fixed 83, broken 0, p = 2.07e-25
+FINISH all 101 guesses, L20, 5 rounds (cheap): answered 95, right 83, wrong 12 of 100 | extra per shot (all shots): +1.170 runs, +23.1 steps, mean wait +0.25 | per no-answer shot: 468 runs, 9243 steps, longest chain mean 100, max 100
+   SAFEST (repository BP-SF + rescue L20, 5 rounds (cheap))            30 failures vs repository BP-SF    113  (-73.5%)  fixed 83, broken 0, p = 2.07e-25
+
+--- controls on the no-answer shots (lowest-cost pick); steps = extra BP steps per no-answer shot ---
+   method                                       answered  right  wrong     steps   (on 100 no-answer shots)
+   FINISH L100 R1                                     73     69      4      9898
+   FINISH L100 R2                                     88     83      5     19449
+   FINISH L100 R3                                     92     85      7     28632
+   FINISH L20 R5                                      95     83     12      9243
+   FINISH L20 R3                                      90     81      9      5809
+   plain OSD-0 (first attempt's beliefs)             100     53     47         0
+   paired: FINISH L100 R3 85 right vs plain OSD-0 (first attempt's beliefs) 53 right: only first 35, only second 3, p = 6.68e-08
+   paired: FINISH L100 R1 69 right vs plain OSD-0 (first attempt's beliefs) 53 right: only first 22, only second 6, p = 0.00372
+   paired: FINISH L20 R5 83 right vs plain OSD-0 (first attempt's beliefs) 53 right: only first 33, only second 3, p = 2.27e-07

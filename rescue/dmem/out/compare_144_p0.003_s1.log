@@ -1,0 +1,25 @@
+  2000/20000 shots, 52 s
+  4000/20000 shots, 102 s
+  6000/20000 shots, 144 s
+  8000/20000 shots, 190 s
+  10000/20000 shots, 238 s
+  12000/20000 shots, 283 s
+  14000/20000 shots, 336 s
+  16000/20000 shots, 378 s
+  18000/20000 shots, 427 s
+  20000/20000 shots, 468 s
+
+144 code, p=0.003, 20000 shots (seed 1), 468 s on 1 processes
+  repository BP-SF (first converged retry)      : 47 failures
+  Relay-BP, first answer (S=1)                  : 18 failures
+  Relay-BP, cheapest of 5 answers (S=5)         : 11 failures   [no answer at all: 2; mean steps per shot 121]
+  newer BP-SF (memory-BP retries)               : 18 failures   [hard shots 3037; no answer 4; wrong answers 14]
+    + rescue A (finish, 3 rounds)             : 17 failures   [1 of 4 no-answer shots put right]
+    + rescue B (vote solve + singles)         : 14 failures   [4 of 4 no-answer shots put right]
+    + cheapest of A and B                     : 14 failures   [4 of 4 no-answer shots put right]
+    control: vote solve, no singles           : 16 failures   [2 of 4 no-answer shots put right]
+    control: same solve, belief order         : 17 failures   [1 of 4 no-answer shots put right]
+    control: 1 more wave of retries           : 17 failures   [1 of 4 no-answer shots put right]
+    control: 2 more waves                     : 17 failures   [1 of 4 no-answer shots put right]
+    control: 5 more waves                     : 17 failures   [1 of 4 no-answer shots put right]
+    rescue A answered 4 of 4; mean extra steps per no-answer shot 29229 (the 5 extra waves: 8482); rescue B solve 0.18 s

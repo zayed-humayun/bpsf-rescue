@@ -1,0 +1,6 @@
+matrix (2736, 26208) edges 91584 mean row weight 33.5
+1. fast == plain port (guess, beliefs, steps, oscillation counts): 240/240 runs
+2. fixed order: identical to the repository decoder on 120/120 shots; mismatches (my steps, their steps): []
+3. random order, first attempt fails: theirs 102/2000, mine 90/2000, both 59
+   mean steps when both converge: theirs 12.17, mine 12.28; my wrong-class answers 0
+   speed of the fast version: 2.73 ms per step

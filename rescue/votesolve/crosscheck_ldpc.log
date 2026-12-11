@@ -1,0 +1,6 @@
+108_p0.003_n40000_s1     BP 100 steps + OSD-0       shots  134: same class  134, same cost  134, mine cheaper 0, ldpc cheaper 0
+108_p0.003_n40000_s1     BP 100 steps + OSD-CS 10   shots  134: same class  134, same cost  133, mine cheaper 1, ldpc cheaper 0
+144_p0.003_n20000_s1     BP 100 steps + OSD-0       shots   40: same class   40, same cost   40, mine cheaper 0, ldpc cheaper 0
+144_p0.003_n20000_s1     BP 100 steps + OSD-CS 10   shots   40: same class   40, same cost   39, mine cheaper 1, ldpc cheaper 0
+72_p0.003_n150000_s1     BP 100 steps + OSD-0       shots  352: same class  352, same cost  352, mine cheaper 0, ldpc cheaper 0
+72_p0.003_n150000_s1     BP 100 steps + OSD-CS 10   shots  352: same class  349, same cost  350, mine cheaper 2, ldpc cheaper 0

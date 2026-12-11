@@ -1,0 +1,15 @@
+NOTE: this is a LEAN record: every hard shot was stopped at its first converged retry, which is exactly the answer the repository's BP-SF returns. fail_serial, the first attempts and the set of no-answer shots (all retries failed) are exact; any other picking rule or work() is not available. Compare against fail_serial only.
+code 144, p=0.003, 20,000 shots, seed 2: BP-SF failures 53 (repository rule), 53 (rule used on the other shots); shots where NO attempt converged: 46
+how the no-answer shots are handled            answered  right   whole-decoder failures
+finish best   1 failed attempts, 1 round(s)           7      6           47  (-11% vs BP-SF)
+finish best   5 failed attempts, 1 round(s)          15     14           39  (-26% vs BP-SF)
+finish best  20 failed attempts, 1 round(s)          24     21           32  (-40% vs BP-SF)
+finish best 101 failed attempts, 1 round(s)          33     28           25  (-53% vs BP-SF)
+finish best   1 failed attempts, 3 round(s)           8      7           46  (-13% vs BP-SF)
+finish best   5 failed attempts, 3 round(s)          21     19           34  (-36% vs BP-SF)
+finish best  20 failed attempts, 3 round(s)          34     28           25  (-53% vs BP-SF)
+finish best 101 failed attempts, 3 round(s)          42     31           22  (-58% vs BP-SF)
+finish the first attempt only, 1 round                1      1           52  (-2% vs BP-SF)
+unsatisfied checks, best failed attempt: median 4.0 | typical failed attempt: median 17.0
+failed attempts (of all) ) that a single residual run finishes: median 2.0 | steps of a residual run: median 21.0 | distinct classes among finished: median 1.0
+wall 879 s

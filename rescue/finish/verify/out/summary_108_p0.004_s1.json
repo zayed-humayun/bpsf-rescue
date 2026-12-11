@@ -1,0 +1,134 @@
+{
+ "code": "108",
+ "p": 0.004,
+ "shots": 12000,
+ "seed": 1,
+ "scored_shots": 12000,
+ "noans": 393,
+ "lean": true,
+ "rows": {
+  "SAFEST (repository BP-SF + rescue L100, 3 rounds (headline)) vs repository BP-SF": {
+   "label": "   SAFEST (repository BP-SF + rescue L100, 3 rounds (headline))   ",
+   "shots": 12000,
+   "new": 216,
+   "base": 421,
+   "fixed": 205,
+   "broken": 0,
+   "p_value": 3.8893845486632136e-62,
+   "ler_new": 0.0018147484119748203,
+   "ler_base": 0.0035649840171766423,
+   "change": -0.48693586698337293,
+   "extra_runs": 9.658166666666666,
+   "extra_steps": 955.9885,
+   "extra_wait": 9.825,
+   "answered": 305,
+   "right": 205
+  },
+  "SAFEST (repository BP-SF + rescue L100, 1 round) vs repository BP-SF": {
+   "label": "   SAFEST (repository BP-SF + rescue L100, 1 round)               ",
+   "shots": 12000,
+   "new": 267,
+   "base": 421,
+   "fixed": 154,
+   "broken": 0,
+   "p_value": 8.758115402030107e-47,
+   "ler_new": 0.002247596897630544,
+   "ler_base": 0.0035649840171766423,
+   "change": -0.3657957244655582,
+   "extra_runs": 3.30775,
+   "extra_steps": 327.52483333333333,
+   "extra_wait": 3.275,
+   "answered": 192,
+   "right": 154
+  },
+  "SAFEST (repository BP-SF + rescue L100, 2 rounds) vs repository BP-SF": {
+   "label": "   SAFEST (repository BP-SF + rescue L100, 2 rounds)              ",
+   "shots": 12000,
+   "new": 226,
+   "base": 421,
+   "fixed": 195,
+   "broken": 0,
+   "p_value": 3.982729777831131e-59,
+   "ler_new": 0.0018994876038709307,
+   "ler_base": 0.0035649840171766423,
+   "change": -0.46318289786223277,
+   "extra_runs": 6.5385,
+   "extra_steps": 647.1271666666667,
+   "extra_wait": 6.55,
+   "answered": 265,
+   "right": 195
+  },
+  "SAFEST (repository BP-SF + rescue L20, 5 rounds (cheap)) vs repository BP-SF": {
+   "label": "   SAFEST (repository BP-SF + rescue L20, 5 rounds (cheap))       ",
+   "shots": 12000,
+   "new": 216,
+   "base": 421,
+   "fixed": 205,
+   "broken": 0,
+   "p_value": 3.8893845486632136e-62,
+   "ler_new": 0.0018147484119748203,
+   "ler_base": 0.0035649840171766423,
+   "change": -0.48693586698337293,
+   "extra_runs": 15.460166666666666,
+   "extra_steps": 307.28658333333334,
+   "extra_wait": 3.275,
+   "answered": 323,
+   "right": 205
+  },
+  "controls": {
+   "FINISH L100 R1 [n=393]": {
+    "answered": 192,
+    "right": 154,
+    "steps": 10000.758269720101
+   },
+   "FINISH L100 R2 [n=393]": {
+    "answered": 265,
+    "right": 195,
+    "steps": 19759.60814249364
+   },
+   "FINISH L100 R3 [n=393]": {
+    "answered": 305,
+    "right": 205,
+    "steps": 29190.48854961832
+   },
+   "FINISH L20 R5 [n=393]": {
+    "answered": 323,
+    "right": 205,
+    "steps": 9382.796437659033
+   },
+   "FINISH L20 R3 [n=393]": {
+    "answered": 265,
+    "right": 187,
+    "steps": 5874.552162849873
+   },
+   "plain OSD-0 (first attempt's beliefs) [n=393]": {
+    "answered": 393,
+    "right": 114,
+    "steps": 0
+   }
+  },
+  "paired": {
+   "FINISH L100 R3 vs plain OSD-0 (first attempt's beliefs) [n=393]": {
+    "a": 205,
+    "b": 114,
+    "only_a": 116,
+    "only_b": 25,
+    "p": 3.279424499577902e-15
+   },
+   "FINISH L100 R1 vs plain OSD-0 (first attempt's beliefs) [n=393]": {
+    "a": 154,
+    "b": 114,
+    "only_a": 80,
+    "only_b": 40,
+    "p": 0.00033040001839131815
+   },
+   "FINISH L20 R5 vs plain OSD-0 (first attempt's beliefs) [n=393]": {
+    "a": 205,
+    "b": 114,
+    "only_a": 118,
+    "only_b": 27,
+    "p": 9.117043873611705e-15
+   }
+  }
+ }
+}

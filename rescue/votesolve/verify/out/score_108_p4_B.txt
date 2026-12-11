@@ -1,0 +1,17 @@
+CONTROLS on the first 40 no-answer shots (only these 40 are touched in BOTH columns):
+  idea: right 30/40   OSD-0 (c): right 15/40
+  a1 patience: first attempt to 1000 steps             answered   0, right   0/40; extra BP steps per touched shot     900 (per shot over all shots 3.00), wait 900
+       head to head:  idea                                  391 failures vs this control    421  (-7.1%)  fixed 30, broken 0, p = 1.86e-09
+  a2 patience: all 101 runs to 200 steps, lowest cost  answered   6, right   4/40; extra BP steps per touched shot   10089 (per shot over all shots 33.63), wait 100
+       head to head:  idea                                  391 failures vs this control    417  (-6.2%)  fixed 26, broken 0, p = 2.98e-08
+       head to head:  idea                                  391 failures vs this control    417  (-6.2%)  fixed 26, broken 0, p = 2.98e-08
+  b second wave of 100 retries, lowest cost            answered  13, right  11/40; extra BP steps per touched shot    9976 (per shot over all shots 33.25), wait 100
+       head to head:  idea                                  391 failures vs this control    410  (-4.6%)  fixed 19, broken 0, p = 3.81e-06
+       head to head:  idea                                  391 failures vs this control    410  (-4.6%)  fixed 19, broken 0, p = 3.81e-06
+  authors' BP-OSD (ldpc, 1000 steps + OSD-CS 10)       answered  40, right  19/40; extra BP steps per touched shot       0 (per shot over all shots 0.00), wait 0
+       head to head:  idea                                  391 failures vs this control    402  (-2.7%)  fixed 11, broken 0, p = 0.000977
+  (c) OSD-0, first attempt's beliefs                   answered  40, right  15/40; extra BP steps per touched shot       0 (per shot over all shots 0.00), wait 0
+       head to head:  idea                                  391 failures vs this control    406  (-3.7%)  fixed 15, broken 0, p = 6.1e-05
+  OSD + all singles, first attempt's beliefs           answered  40, right  20/40; extra BP steps per touched shot       0 (per shot over all shots 0.00), wait 0
+       head to head:  idea                                  391 failures vs this control    401  (-2.5%)  fixed 10, broken 0, p = 0.00195
+  ldpc BP-OSD time per shot: 197 ms

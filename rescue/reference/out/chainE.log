@@ -1,0 +1,8 @@
+bposd_108_i100_noans_0of1: 134 shots in 15 s | BP converged 0 | OSD called 134 | failures OSD-10 51, OSD-0 87 | mean BP steps 100.0 | easy shots identical to recorded first attempt 0 of 0
+bposd_144_i100_noans_0of1: 40 shots in 14 s | BP converged 0 | OSD called 40 | failures OSD-10 13, OSD-0 22 | mean BP steps 100.0 | easy shots identical to recorded first attempt 0 of 0
+shot 1050:   14.9 s  proven optimal True  cost 247.71 (true error's cost 247.71)  right class True
+shot 1259:   60.0 s  proven optimal False  cost 281.18 (true error's cost 283.67)  right class True
+shot 1591:    5.5 s  proven optimal True  cost 167.08 (true error's cost 167.08)  right class True
+shot 1630:    7.7 s  proven optimal True  cost 207.60 (true error's cost 212.72)  right class True
+shot 2630:   60.0 s  proven optimal False  cost 286.75 (true error's cost 285.44)  right class False
+shot 3351:   60.0 s  proven optimal False  cost 225.84 (true error's cost 238.09)  right class True

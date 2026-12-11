@@ -1,0 +1,45 @@
+
+=== 108 p=0.004, 12,000 shots, seed 1 (LEAN record: fail_mincost not available) ===
+repository BP-SF: 421 failures; hard shots 3263; no-answer shots 393 (3.275% of shots); pass A done on 393, pass B on 40
+checks: flip sets regenerated identically on 393/393; retries that converged on regeneration: 0; developer's solver gives the same answer on 389/393 (same class 393)
+
+WHOLE DECODER, repository rule on untouched shots; no-answer shots handled by:
+  right  287/393  vote + all singles                    134 failures vs repo BP-SF    421  (-68.2%)  fixed 287, broken 0, p = 8.04e-87
+  right  200/393  vote plain                            221 failures vs repo BP-SF    421  (-47.5%)  fixed 200, broken 0, p = 1.24e-60
+  right  274/393  vote (first 20 retries) + all singles    147 failures vs repo BP-SF    421  (-65.1%)  fixed 274, broken 0, p = 6.59e-83
+  right  114/393  OSD-0, first attempt's beliefs        307 failures vs repo BP-SF    421  (-27.1%)  fixed 114, broken 0, p = 9.63e-35
+  right  217/393  OSD + all singles, first attempt's beliefs    204 failures vs repo BP-SF    421  (-51.5%)  fixed 217, broken 0, p = 9.5e-66
+  head to head (same shots):
+                  idea vs vote plain                    134 failures vs it    221  (-39.4%)  fixed 97, broken 10, p = 4.82e-19
+                  idea vs vote (first 20 retries) + all singles    134 failures vs it    147  (-8.8%)  fixed 47, broken 34, p = 0.182
+                  idea vs OSD-0, first attempt's beliefs    134 failures vs it    307  (-56.4%)  fixed 187, broken 14, p = 8.52e-40
+                  idea vs OSD + all singles, first attempt's beliefs    134 failures vs it    204  (-34.3%)  fixed 105, broken 35, p = 2.56e-09
+  idea's wrong answers: 106; of these 21 cost LESS than the true faults (analysis only)
+  solve: matrix 594 x 5508; columns looked at median 4946 (min 3034, max 5236); candidates 4918; my solve+search median 63 ms; BP in the same process 0.169 ms per step -> solve = 374 BP steps
+  faults with a vote: median 367; switched column position: median 299, plain answer kept on 27 shots
+
+CONTROLS on the first 40 no-answer shots (only these 40 are touched in BOTH columns):
+108 p=0.003 seed 2: 152 no-answer shots; idea right 121, ldpc BP1000 + OSD-CS10 right 92
+    whole decoder: BP-SF then ldpc BP1000 + OSD-CS10      82 failures vs repo BP-SF    174  (-52.9%)  fixed 92, broken 0, p = 4.04e-28
+    head to head:  idea                                   53 failures vs ldpc BP1000 + OSD-CS10     82  (-35.4%)  fixed 41, broken 12, p = 8.17e-05
+108 p=0.003 seed 2: 152 no-answer shots; idea right 121, ldpc BP100 + OSD-CS10 right 88
+    whole decoder: BP-SF then ldpc BP100 + OSD-CS10       86 failures vs repo BP-SF    174  (-50.6%)  fixed 88, broken 0, p = 6.46e-27
+    head to head:  idea                                   53 failures vs ldpc BP100 + OSD-CS10     86  (-38.4%)  fixed 39, broken 6, p = 5.42e-07
+144 p=0.003 seed 2: 46 no-answer shots; idea right 37, ldpc BP1000 + OSD-CS10 right 31
+    whole decoder: BP-SF then ldpc BP1000 + OSD-CS10      22 failures vs repo BP-SF     53  (-58.5%)  fixed 31, broken 0, p = 9.31e-10
+    head to head:  idea                                   16 failures vs ldpc BP1000 + OSD-CS10     22  (-27.3%)  fixed 10, broken 4, p = 0.18
+144 p=0.003 seed 2: 46 no-answer shots; idea right 37, ldpc BP100 + OSD-CS10 right 31
+    whole decoder: BP-SF then ldpc BP100 + OSD-CS10       22 failures vs repo BP-SF     53  (-58.5%)  fixed 31, broken 0, p = 9.31e-10
+    head to head:  idea                                   16 failures vs ldpc BP100 + OSD-CS10     22  (-27.3%)  fixed 8, broken 2, p = 0.109
+108 p=0.004 seed 1: 393 no-answer shots; idea right 287, ldpc BP1000 + OSD-CS10 right 196
+    whole decoder: BP-SF then ldpc BP1000 + OSD-CS10     225 failures vs repo BP-SF    421  (-46.6%)  fixed 196, broken 0, p = 1.99e-59
+    head to head:  idea                                  134 failures vs ldpc BP1000 + OSD-CS10    225  (-40.4%)  fixed 112, broken 21, p = 3.32e-16
+108 p=0.004 seed 1: 393 no-answer shots; idea right 287, ldpc BP100 + OSD-CS10 right 216
+    whole decoder: BP-SF then ldpc BP100 + OSD-CS10      205 failures vs repo BP-SF    421  (-51.3%)  fixed 216, broken 0, p = 1.9e-65
+    head to head:  idea                                  134 failures vs ldpc BP100 + OSD-CS10    205  (-34.6%)  fixed 105, broken 34, p = 1.26e-09
+72 p=0.003 seed 2: 334 no-answer shots; idea right 173, ldpc BP1000 + OSD-CS10 right 130
+    whole decoder: BP-SF then ldpc BP1000 + OSD-CS10    2478 failures vs repo BP-SF   2608  (-5.0%)  fixed 130, broken 0, p = 1.47e-39
+    head to head:  idea                                 2435 failures vs ldpc BP1000 + OSD-CS10   2478  (-1.7%)  fixed 72, broken 29, p = 2.24e-05
+72 p=0.003 seed 2: 334 no-answer shots; idea right 173, ldpc BP100 + OSD-CS10 right 114
+    whole decoder: BP-SF then ldpc BP100 + OSD-CS10     2494 failures vs repo BP-SF   2608  (-4.4%)  fixed 114, broken 0, p = 9.63e-35
+    head to head:  idea                                 2435 failures vs ldpc BP100 + OSD-CS10   2494  (-2.4%)  fixed 84, broken 25, p = 1.22e-08

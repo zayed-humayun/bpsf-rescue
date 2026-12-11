@@ -1,0 +1,36 @@
+  600/6000 shots, 255 s
+  1200/6000 shots, 592 s
+  1800/6000 shots, 1117 s
+  2400/6000 shots, 1382 s
+  3000/6000 shots, 1693 s
+  3600/6000 shots, 2070 s
+  4200/6000 shots, 2464 s
+  4800/6000 shots, 2715 s
+  5400/6000 shots, 3158 s
+  6000/6000 shots, 3573 s
+
+288 code, p=0.004, 6000 shots (fresh shots, seed 13), 3573 s on 4 processes
+  Relay-BP (no scaling), first answer, 301 legs      : 1 failures
+  Relay-BP (no scaling), cheapest of 5, 601 legs     : 0 failures   [no answer at all: 0; mean steps per shot 287]
+  Relay-BP (scaling 1-2^-t), first answer, 301 legs      : 2 failures
+  Relay-BP (scaling 1-2^-t), cheapest of 5, 601 legs     : 0 failures   [no answer at all: 0; mean steps per shot 258]
+  original BP-SF, my port (the code's own BP)   : 25 failures   [hard shots 1109; no answer 25; wrong answers 0]
+    + rescue A (finish, 3 rounds)             : 4 failures   [21 of 25 no-answer shots put right]
+    + rescue B (vote solve + singles)         : 0 failures   [25 of 25 no-answer shots put right]
+    + cheapest of A and B                     : 0 failures   [25 of 25 no-answer shots put right]
+    control: vote solve, no singles           : 7 failures   [18 of 25 no-answer shots put right]
+    control: same solve, belief order         : 5 failures   [20 of 25 no-answer shots put right]
+    control: 1 more wave of retries           : 23 failures   [2 of 25 no-answer shots put right]
+    control: 2 more waves                     : 17 failures   [8 of 25 no-answer shots put right]
+    control: 3 more waves                     : 15 failures   [10 of 25 no-answer shots put right]
+    rescue A answered 21 of 25; mean extra steps per no-answer shot 29234 (the 3 extra waves: 23804); rescue B solve 2.47 s
+  newer BP-SF (memory-BP retries)               : 123 failures   [hard shots 4326; no answer 123; wrong answers 0]
+    + rescue A (finish, 3 rounds)             : 19 failures   [104 of 123 no-answer shots put right]
+    + rescue B (vote solve + singles)         : 0 failures   [123 of 123 no-answer shots put right]
+    + cheapest of A and B                     : 0 failures   [123 of 123 no-answer shots put right]
+    control: vote solve, no singles           : 7 failures   [116 of 123 no-answer shots put right]
+    control: same solve, belief order         : 16 failures   [107 of 123 no-answer shots put right]
+    control: 1 more wave of retries           : 69 failures   [54 of 123 no-answer shots put right]
+    control: 2 more waves                     : 54 failures   [69 of 123 no-answer shots put right]
+    control: 5 more waves                     : 35 failures   [88 of 123 no-answer shots put right]
+    rescue A answered 104 of 123; mean extra steps per no-answer shot 29227 (the 5 extra waves: 13640); rescue B solve 2.61 s

@@ -1,0 +1,16 @@
+
+code 144, p=0.003, 20,000 shots, seed 1. Ordinary BP-SF: 47 failures (repository rule), 46 (lowest-cost rule), 44 (perfect picker).
+No-answer shots (the only shots touched): 40 = 0.200% of all shots. BP-SF's own work per shot: 13.53 BP runs, 961 BP steps.
+Each line: the no-answer shots are handled by the named method. 'elsewhere' = picking rule on the shots
+that are not touched (repo = first converged retry, the repository's rule; lowcost = lowest-cost retry).
+
+                                                                              |            elsewhere: repo |                               elsewhere: lowcost
+no-answer shots handled by                                         answ right | fail         vs repo BP-SF | fail         vs repo BP-SF      vs lowcost BP-SF
+control: OSD-0, first attempt's beliefs                              40    18 |   29  -38% f18 b0 p=7.6e-06 |   28  -40% f19 b0 p=3.8e-06  -39% f18 b0 p=7.6e-06
+control: OSD + all singles, first attempt's beliefs                  40    27 |   20  -57% f27 b0 p=1.5e-08 |   19  -60% f28 b0 p=7.5e-09  -59% f27 b0 p=1.5e-08
+control: OSD-CS 10, first attempt's beliefs                          40    27 |   20  -57% f27 b0 p=1.5e-08 |   19  -60% f28 b0 p=7.5e-09  -59% f27 b0 p=1.5e-08
+vote-ordered solve, plain                                            40    27 |   20  -57% f27 b0 p=1.5e-08 |   19  -60% f28 b0 p=7.5e-09  -59% f27 b0 p=1.5e-08
+vote-ordered solve + all singles                                     40    34 |   13  -72% f34 b0 p=1.2e-10 |   12  -74% f35 b0 p=5.8e-11  -74% f34 b0 p=1.2e-10
+vote-ordered solve + all singles, first 20 retries only              40    35 |   12  -74% f35 b0 p=5.8e-11 |   11  -77% f36 b0 p=2.9e-11  -76% f35 b0 p=5.8e-11
+
+(f = shots fixed, b = shots broken, p = exact paired p-value, all against the named baseline on the same shots)

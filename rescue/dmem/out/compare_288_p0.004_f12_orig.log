@@ -1,0 +1,22 @@
+  200/2000 shots, 29 s
+  400/2000 shots, 77 s
+  600/2000 shots, 166 s
+  800/2000 shots, 314 s
+  1000/2000 shots, 409 s
+  1200/2000 shots, 576 s
+  1400/2000 shots, 643 s
+  1600/2000 shots, 826 s
+  1800/2000 shots, 866 s
+  2000/2000 shots, 1051 s
+
+288 code, p=0.004, 2000 shots (fresh shots, seed 12), 1051 s on 3 processes
+  original BP-SF, my port (the code's own BP)   : 16 failures   [hard shots 377; no answer 16; wrong answers 0]
+    + rescue A (finish, 3 rounds)             : 1 failures   [15 of 16 no-answer shots put right]
+    + rescue B (vote solve + singles)         : 1 failures   [15 of 16 no-answer shots put right]
+    + cheapest of A and B                     : 1 failures   [15 of 16 no-answer shots put right]
+    control: vote solve, no singles           : 3 failures   [13 of 16 no-answer shots put right]
+    control: same solve, belief order         : 3 failures   [13 of 16 no-answer shots put right]
+    control: 1 more wave of retries           : 9 failures   [7 of 16 no-answer shots put right]
+    control: 2 more waves                     : 5 failures   [11 of 16 no-answer shots put right]
+    control: 3 more waves                     : 4 failures   [12 of 16 no-answer shots put right]
+    rescue A answered 15 of 16; mean extra steps per no-answer shot 28552 (the 3 extra waves: 13223); rescue B solve 2.38 s

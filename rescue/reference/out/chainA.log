@@ -1,0 +1,34 @@
+  2000/20000  23 s
+  4000/20000  45 s
+  6000/20000  68 s
+  8000/20000  96 s
+  10000/20000  122 s
+  12000/20000  143 s
+  14000/20000  167 s
+  16000/20000  189 s
+  18000/20000  211 s
+  20000/20000  235 s
+bposd_108_i1000_all_0of2: 20000 shots in 235 s | BP converged 19212 | OSD called 788 | failures OSD-10 108, OSD-0 218 | mean BP steps 72.6 | easy shots identical to recorded first attempt 18111 of 18111
+  2000/20000  27 s
+  4000/20000  52 s
+  6000/20000  78 s
+  8000/20000  102 s
+  10000/20000  129 s
+  12000/20000  154 s
+  14000/20000  177 s
+  16000/20000  202 s
+  18000/20000  223 s
+  20000/20000  247 s
+bposd_108_i1000_all_1of2: 20000 shots in 247 s | BP converged 19220 | OSD called 780 | failures OSD-10 88, OSD-0 195 | mean BP steps 73.7 | easy shots identical to recorded first attempt 18065 of 18065
+  2000/10000  85 s
+  4000/10000  161 s
+  6000/10000  232 s
+  8000/10000  301 s
+  10000/10000  373 s
+bposd_144_i1000_all_0of2: 10000 shots in 373 s | BP converged 9567 | OSD called 433 | failures OSD-10 25, OSD-0 42 | mean BP steps 90.7 | easy shots identical to recorded first attempt 8727 of 8727
+  2000/10000  80 s
+  4000/10000  150 s
+  6000/10000  223 s
+  8000/10000  299 s
+  10000/10000  367 s
+bposd_144_i1000_all_1of2: 10000 shots in 367 s | BP converged 9589 | OSD called 411 | failures OSD-10 20, OSD-0 44 | mean BP steps 86.4 | easy shots identical to recorded first attempt 8767 of 8767

@@ -1,0 +1,19 @@
+
+=== 144 p=0.003, 20,000 shots, seed 2 (LEAN record: fail_mincost not available) ===
+repository BP-SF: 53 failures; hard shots 2499; no-answer shots 46 (0.230% of shots); pass A done on 46, pass B on 0
+checks: flip sets regenerated identically on 46/46; retries that converged on regeneration: 0; developer's solver gives the same answer on 45/46 (same class 46)
+
+WHOLE DECODER, repository rule on untouched shots; no-answer shots handled by:
+  right   37/46   vote + all singles                     16 failures vs repo BP-SF     53  (-69.8%)  fixed 37, broken 0, p = 1.46e-11
+  right   29/46   vote plain                             24 failures vs repo BP-SF     53  (-54.7%)  fixed 29, broken 0, p = 3.73e-09
+  right   35/46   vote (first 20 retries) + all singles     18 failures vs repo BP-SF     53  (-66.0%)  fixed 35, broken 0, p = 5.82e-11
+  right   26/46   OSD-0, first attempt's beliefs         27 failures vs repo BP-SF     53  (-49.1%)  fixed 26, broken 0, p = 2.98e-08
+  right   32/46   OSD + all singles, first attempt's beliefs     21 failures vs repo BP-SF     53  (-60.4%)  fixed 32, broken 0, p = 4.66e-10
+  head to head (same shots):
+                  idea vs vote plain                     16 failures vs it     24  (-33.3%)  fixed 8, broken 0, p = 0.00781
+                  idea vs vote (first 20 retries) + all singles     16 failures vs it     18  (-11.1%)  fixed 5, broken 3, p = 0.727
+                  idea vs OSD-0, first attempt's beliefs     16 failures vs it     27  (-40.7%)  fixed 11, broken 0, p = 0.000977
+                  idea vs OSD + all singles, first attempt's beliefs     16 failures vs it     21  (-23.8%)  fixed 7, broken 2, p = 0.18
+  idea's wrong answers: 9; of these 0 cost LESS than the true faults (analysis only)
+  solve: matrix 936 x 8784; columns looked at median 7939 (min 5899, max 8275); candidates 7854; my solve+search median 286 ms; BP in the same process 0.650 ms per step -> solve = 440 BP steps
+  faults with a vote: median 334; switched column position: median 197, plain answer kept on 3 shots

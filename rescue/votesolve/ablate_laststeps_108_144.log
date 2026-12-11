@@ -1,0 +1,60 @@
+code 108, p=0.003, 40,000 shots (seed 1): BP-SF fails 156 times (repository rule), 149 (lowest-cost rule); no-answer shots: 134, cached 134
+TABLE 1: orderings. Each is solved plainly and with the all-singles search.
+ordering                                                                     plain whole  +all singles whole vs BP-SF cheaper
+A1 votes of all attempts                                                        63    93           117    39     -75%       2
+A2 votes of first attempt + first 20 retries                                    65    91           103    53     -66%       3
+B8 votes of first attempt + first 20 retries, last 1 BP step(s) of each         65    91           103    53     -66%       3
+B8 votes of first attempt + first 20 retries, last 2 BP step(s) of each         64    92           110    46     -71%       2
+B8 votes of first attempt + first 20 retries, last 4 BP step(s) of each         61    95           110    46     -71%       4
+TABLE 2: how much search, for three orderings (right answers of the no-answer shots; in brackets: cheaper)
+search                                                                  A1          A2
+plain solve (non-chosen columns off)                                63 (0)      65 (0)
++ singles of the first 10 non-chosen columns                        63 (1)      65 (1)
++ singles of the first 60                                           76 (1)      74 (1)
++ singles of the first 200                                          91 (1)      80 (2)
++ singles of the first 600                                         109 (1)      94 (2)
++ singles of the first 2000                                        116 (2)     101 (3)
++ ALL singles                                                      117 (2)     103 (3)
++ all singles, repeated up to 2 times (greedy)                     117 (7)     103 (5)
++ all singles, repeated up to 5 times (greedy)                     117 (7)     103 (6)
++ all singles + pairs of the first 10 (BP-OSD's OSD-CS 10)         116 (2)     103 (3)
++ all singles + pairs of the first 60 (OSD-CS 60)                  114 (5)     106 (3)
++ all patterns of the first 10 (OSD-E 10)                           64 (1)      65 (1)
+   columns: A1 votes of all attempts; A2 votes of first attempt + first 20 retries
+vote-ordered solve (A1): matrix 594 x 5508, rank 590; faults with at least one vote: median 300
+columns looked at until the solve is complete: median 4906, min 2862, max 5186
+columns looked at until 50% / 90% / 99% of the independent columns are found: median 1261 / 3989 / 4696
+all-singles search (A1): a single column was switched on in 128 of 134 shots; its position in the order: median 234, max 5414; patterns tried per shot: 4919
+unsatisfied checks of the best failed guess: median 3; of a typical one: median 17
+wall time in this numpy code: elimination 89 ms, all-singles search 47 ms per solve (shared machine)
+wall 117 s
+code 144, p=0.003, 20,000 shots (seed 1): BP-SF fails 47 times (repository rule), 46 (lowest-cost rule); no-answer shots: 40, cached 40
+TABLE 1: orderings. Each is solved plainly and with the all-singles search.
+ordering                                                                     plain whole  +all singles whole vs BP-SF cheaper
+A1 votes of all attempts                                                        27    20            34    13     -72%       0
+A2 votes of first attempt + first 20 retries                                    25    22            35    12     -74%       1
+B8 votes of first attempt + first 20 retries, last 1 BP step(s) of each         25    22            35    12     -74%       1
+B8 votes of first attempt + first 20 retries, last 2 BP step(s) of each         22    25            36    11     -77%       0
+B8 votes of first attempt + first 20 retries, last 4 BP step(s) of each         25    22            33    14     -70%       2
+TABLE 2: how much search, for three orderings (right answers of the no-answer shots; in brackets: cheaper)
+search                                                                  A1          A2
+plain solve (non-chosen columns off)                                27 (0)      25 (0)
++ singles of the first 10 non-chosen columns                        27 (0)      25 (0)
++ singles of the first 60                                           28 (0)      27 (1)
++ singles of the first 200                                          33 (0)      32 (1)
++ singles of the first 600                                          36 (0)      34 (1)
++ singles of the first 2000                                         34 (0)      35 (1)
++ ALL singles                                                       34 (0)      35 (1)
++ all singles, repeated up to 2 times (greedy)                      34 (0)      35 (1)
++ all singles, repeated up to 5 times (greedy)                      34 (1)      35 (2)
++ all singles + pairs of the first 10 (BP-OSD's OSD-CS 10)          34 (0)      35 (1)
++ all singles + pairs of the first 60 (OSD-CS 60)                   34 (0)      35 (1)
++ all patterns of the first 10 (OSD-E 10)                           27 (0)      25 (0)
+   columns: A1 votes of all attempts; A2 votes of first attempt + first 20 retries
+vote-ordered solve (A1): matrix 936 x 8784, rank 930; faults with at least one vote: median 374
+columns looked at until the solve is complete: median 7951, min 7224, max 8213
+columns looked at until 50% / 90% / 99% of the independent columns are found: median 2226 / 6472 / 7614
+all-singles search (A1): a single column was switched on in 39 of 40 shots; its position in the order: median 261, max 7994; patterns tried per shot: 7855
+unsatisfied checks of the best failed guess: median 6; of a typical one: median 20
+wall time in this numpy code: elimination 198 ms, all-singles search 108 ms per solve (shared machine)
+wall 72 s

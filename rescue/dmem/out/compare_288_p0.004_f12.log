@@ -1,0 +1,26 @@
+  200/2000 shots, 136 s
+  400/2000 shots, 309 s
+  600/2000 shots, 532 s
+  800/2000 shots, 780 s
+  1000/2000 shots, 880 s
+  1200/2000 shots, 1206 s
+  1400/2000 shots, 1458 s
+  1600/2000 shots, 1815 s
+  1800/2000 shots, 1957 s
+  2000/2000 shots, 2177 s
+
+288 code, p=0.004, 2000 shots (fresh shots, seed 12), 2177 s on 1 processes
+  Relay-BP (no scaling), first answer, 301 legs      : 0 failures
+  Relay-BP (no scaling), cheapest of 5, 601 legs     : 0 failures   [no answer at all: 0; mean steps per shot 282]
+  Relay-BP (scaling 1-2^-t), first answer, 301 legs      : 0 failures
+  Relay-BP (scaling 1-2^-t), cheapest of 5, 601 legs     : 0 failures   [no answer at all: 0; mean steps per shot 241]
+  newer BP-SF (memory-BP retries)               : 54 failures   [hard shots 1440; no answer 54; wrong answers 0]
+    + rescue A (finish, 3 rounds)             : 7 failures   [47 of 54 no-answer shots put right]
+    + rescue B (vote solve + singles)         : 1 failures   [53 of 54 no-answer shots put right]
+    + cheapest of A and B                     : 1 failures   [53 of 54 no-answer shots put right]
+    control: vote solve, no singles           : 3 failures   [51 of 54 no-answer shots put right]
+    control: same solve, belief order         : 6 failures   [48 of 54 no-answer shots put right]
+    control: 1 more wave of retries           : 32 failures   [22 of 54 no-answer shots put right]
+    control: 2 more waves                     : 25 failures   [29 of 54 no-answer shots put right]
+    control: 5 more waves                     : 10 failures   [44 of 54 no-answer shots put right]
+    rescue A answered 47 of 54; mean extra steps per no-answer shot 29098 (the 5 extra waves: 13113); rescue B solve 2.12 s

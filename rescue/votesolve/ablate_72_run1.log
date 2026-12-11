@@ -1,0 +1,54 @@
+code 72, p=0.003, 150,000 shots (seed 1): BP-SF fails 2605 times (repository rule), 2349 (lowest-cost rule); no-answer shots: 352, cached 352
+Numbers are no-answer shots answered in the TRUE class ('right'); every variant answers every shot.
+'whole' = whole-decoder failures if the no-answer shots are handled this way (repository rule elsewhere).
+'cheaper' = wrong answers that cost LESS than the true faults (a better search cannot fix those).
+
+TABLE 1: orderings. Each is solved plainly and with the all-singles search.
+ordering                                                                     plain whole  +all singles whole vs BP-SF cheaper
+A0 CONTROL: first attempt's beliefs (BP-OSD's order)                            72  2533           114  2491      -4%      31
+A1 votes of all attempts                                                       108  2497           160  2445      -6%      61
+A3 summed beliefs of all attempts (scout's sign rule)                          111  2494           163  2442      -6%      72
+A4 votes, ties by summed beliefs (scout's sign rule)                           123  2482           169  2436      -6%      70
+B1 votes weighted 1/(1+unsatisfied checks)                                     113  2492           167  2438      -6%      63
+B2 votes weighted exp(-unsatisfied/4)                                          107  2498           158  2447      -6%      64
+B3 votes of the 5 attempts with fewest unsatisfied checks                      100  2505           157  2448      -6%      54
+B3 votes of the 20 attempts with fewest unsatisfied checks                     108  2497           159  2446      -6%      58
+B4 summed beliefs of all attempts (sign flipped on assumed faults)             111  2494           165  2440      -6%      72
+B5 summed beliefs clipped to +-2                                               114  2491           173  2432      -7%      62
+B5 summed beliefs clipped to +-10                                              115  2490           166  2439      -6%      70
+B6 mean fault probability over attempts                                        127  2478           181  2424      -7%      66
+B7 votes, then mean fault probability inside a tie                             122  2483           169  2436      -6%      66
+C1 votes of first attempt + first 0 retries                                     72  2533           114  2491      -4%      31
+C1 votes of first attempt + first 5 retries                                    101  2504           154  2451      -6%      57
+C1 votes of first attempt + first 10 retries                                   101  2504           145  2460      -6%      62
+C1 votes of first attempt + first 20 retries                                   108  2497           160  2445      -6%      61
+C4 votes of the retries without the first attempt                              105  2500           155  2450      -6%      62
+D1 ties by the prior cost of the fault (cheapest first)                        101  2504           159  2446      -6%      57
+D2 ties by column index (no information)                                        94  2511           146  2459      -6%      53
+D3 ties by first attempt's oscillation count (most first)                      120  2485           183  2422      -7%      58
+D4 ties by summed beliefs (sign flipped on assumed faults)                     123  2482           169  2436      -6%      70
+G1 anchored on the guess with fewest unsatisfied checks                        113  2492           157  2448      -6%      54
+
+TABLE 2: how much search, for three orderings (right answers of the no-answer shots; in brackets: cheaper)
+search                                                                  A0          A1
+plain solve (non-chosen columns off)                                72 (6)    108 (11)
++ singles of the first 10 non-chosen columns                        75 (9)    117 (22)
++ singles of the first 60                                          92 (20)    146 (44)
++ singles of the first 200                                        112 (29)    158 (56)
++ singles of the first 600                                        116 (31)    161 (61)
++ singles of the first 2000                                       114 (31)    160 (61)
++ ALL singles                                                     114 (31)    160 (61)
++ all singles, repeated up to 2 times (greedy)                    118 (53)    165 (79)
++ all singles, repeated up to 5 times (greedy)                    119 (68)    166 (81)
++ all singles + pairs of the first 10 (BP-OSD's OSD-CS 10)        115 (34)    157 (62)
++ all singles + pairs of the first 60 (OSD-CS 60)                 123 (44)    187 (79)
++ all patterns of the first 10 (OSD-E 10)                          77 (12)    114 (30)
+   columns: A0 CONTROL: first attempt's beliefs (BP-OSD's order); A1 votes of all attempts
+
+vote-ordered solve (A1): matrix 252 x 2232, rank 246; faults with at least one vote: median 102
+columns looked at until the solve is complete: median 1922, min 1138, max 2073
+columns looked at until 50% / 90% / 99% of the independent columns are found: median 324 / 1584 / 1857
+all-singles search (A1): a single column was switched on in 333 of 352 shots; its position in the order: median 150, max 2158; patterns tried per shot: 1987
+unsatisfied checks of the best failed guess: median 7; of a typical one: median 15
+wall time in this numpy code: elimination 18 ms, all-singles search 27 ms per solve (shared machine)
+wall 292 s

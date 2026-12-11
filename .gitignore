@@ -1,0 +1,27 @@
+.venv/
+__pycache__/
+build/
+dist/
+*.egg-info/
+*.so
+.vscode/
+.DS_Store
+*.pyd
+*.txt
+minimal_bp_decoder/src_python/myldpc/bp_decoder/_bp_decoder.cpp
+
+# --- added for the rescue experiments ---
+!requirements.txt
+!rescue/**/*.txt
+# recorded shots and caches: large, rebuilt by the scripts
+data/
+rescue/**/cache/
+*.pkl
+*.pkls
+*.npy
+*.npz
+# build output of rescue/dmem
+rescue/dmem/dmembp.c
+# local leftovers
+_archive_local/
+*.zip

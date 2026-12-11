@@ -1,0 +1,12 @@
+code 144, p=0.003, 20,000 shots (seed 1): BP-SF fails 47 times; no-answer shots 40
+  right   18 of 40       59 ms per shot   BP-SF, then BP 100 steps + OSD-0       29 failures vs BP-SF     47  (-38.3%)  fixed 18, broken 0, p = 7.63e-06
+  right   27 of 40      338 ms per shot   BP-SF, then BP 100 steps + OSD-CS 10     20 failures vs BP-SF     47  (-57.4%)  fixed 27, broken 0, p = 1.49e-08
+  right   32 of 40      592 ms per shot   BP-SF, then BP 1000 steps + OSD-CS 10 (the authors' BP-OSD setting)     15 failures vs BP-SF     47  (-68.1%)  fixed 32, broken 0, p = 4.66e-10
+head to head, BP-SF then 'vote-ordered solve + all singles' against BP-SF then ...
+   ... BP 100 steps + OSD-0            13 failures vs it     29  (-55.2%)  fixed 17, broken 1, p = 0.000145
+   ... BP 100 steps + OSD-CS 10        13 failures vs it     20  (-35.0%)  fixed 9, broken 2, p = 0.0654
+   ... BP 1000 steps + OSD-CS 10 (the authors'      13 failures vs it     15  (-13.3%)  fixed 5, broken 3, p = 0.727
+head to head, BP-SF then '(ii) cheapest of FINISH 3r and vote solve + all singles' against BP-SF then ...
+   ... BP 100 steps + OSD-0            13 failures vs it     29  (-55.2%)  fixed 17, broken 1, p = 0.000145
+   ... BP 100 steps + OSD-CS 10        13 failures vs it     20  (-35.0%)  fixed 9, broken 2, p = 0.0654
+   ... BP 1000 steps + OSD-CS 10 (the authors'      13 failures vs it     15  (-13.3%)  fixed 5, broken 3, p = 0.727

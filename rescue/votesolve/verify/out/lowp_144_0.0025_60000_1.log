@@ -1,0 +1,19 @@
+
+=== 144 p=0.0025, 60,000 shots, seed 1 (LEAN record: fail_mincost not available) ===
+repository BP-SF: 33 failures; hard shots 3937; no-answer shots 29 (0.048% of shots); pass A done on 29, pass B on 0
+checks: flip sets regenerated identically on 29/29; retries that converged on regeneration: 0; developer's solver gives the same answer on 29/29 (same class 29)
+
+WHOLE DECODER, repository rule on untouched shots; no-answer shots handled by:
+  right   27/29   vote + all singles                      6 failures vs repo BP-SF     33  (-81.8%)  fixed 27, broken 0, p = 1.49e-08
+  right   19/29   vote plain                             14 failures vs repo BP-SF     33  (-57.6%)  fixed 19, broken 0, p = 3.81e-06
+  right   27/29   vote (first 20 retries) + all singles      6 failures vs repo BP-SF     33  (-81.8%)  fixed 27, broken 0, p = 1.49e-08
+  right   17/29   OSD-0, first attempt's beliefs         16 failures vs repo BP-SF     33  (-51.5%)  fixed 17, broken 0, p = 1.53e-05
+  right   22/29   OSD + all singles, first attempt's beliefs     11 failures vs repo BP-SF     33  (-66.7%)  fixed 22, broken 0, p = 4.77e-07
+  head to head (same shots):
+                  idea vs vote plain                      6 failures vs it     14  (-57.1%)  fixed 9, broken 1, p = 0.0215
+                  idea vs vote (first 20 retries) + all singles      6 failures vs it      6  (+0.0%)  fixed 1, broken 1, p = 1
+                  idea vs OSD-0, first attempt's beliefs      6 failures vs it     16  (-62.5%)  fixed 11, broken 1, p = 0.00635
+                  idea vs OSD + all singles, first attempt's beliefs      6 failures vs it     11  (-45.5%)  fixed 5, broken 0, p = 0.0625
+  idea's wrong answers: 2; of these 0 cost LESS than the true faults (analysis only)
+  solve: matrix 936 x 8784; columns looked at median 7846 (min 6564, max 8157); candidates 7854; my solve+search median 139 ms; BP in the same process 0.321 ms per step -> solve = 433 BP steps
+  faults with a vote: median 305; switched column position: median 427, plain answer kept on 2 shots

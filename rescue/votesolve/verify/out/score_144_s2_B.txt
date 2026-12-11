@@ -1,0 +1,27 @@
+CONTROLS on the first 25 no-answer shots (only these 25 are touched in BOTH columns):
+  idea: right 19/25   OSD-0 (c): right 14/25
+  a1 patience: first attempt to 1000 steps             answered   0, right   0/25; extra BP steps per touched shot     900 (per shot over all shots 1.12), wait 900
+       whole decoder: control                                53 failures vs repo BP-SF     53  (+0.0%)  fixed 0, broken 0, p = 1
+       head to head:  idea                                   34 failures vs this control     53  (-35.8%)  fixed 19, broken 0, p = 3.81e-06
+  a2 patience: all 101 runs to 200 steps, lowest cost  answered   3, right   3/25; extra BP steps per touched shot   10089 (per shot over all shots 12.61), wait 100
+       whole decoder: control                                50 failures vs repo BP-SF     53  (-5.7%)  fixed 3, broken 0, p = 0.25
+       head to head:  idea                                   34 failures vs this control     50  (-32.0%)  fixed 16, broken 0, p = 3.05e-05
+  a2 same, first converged in list order               answered   3, right   3/25; extra BP steps per touched shot   10089 (per shot over all shots 12.61), wait 100
+       whole decoder: control                                50 failures vs repo BP-SF     53  (-5.7%)  fixed 3, broken 0, p = 0.25
+       head to head:  idea                                   34 failures vs this control     50  (-32.0%)  fixed 16, broken 0, p = 3.05e-05
+  b second wave of 100 retries, lowest cost            answered   8, right   7/25; extra BP steps per touched shot    9969 (per shot over all shots 12.46), wait 100
+       whole decoder: control                                46 failures vs repo BP-SF     53  (-13.2%)  fixed 7, broken 0, p = 0.0156
+       head to head:  idea                                   34 failures vs this control     46  (-26.1%)  fixed 12, broken 0, p = 0.000488
+  b same, first converged in list order                answered   8, right   7/25; extra BP steps per touched shot    9969 (per shot over all shots 12.46), wait 100
+       whole decoder: control                                46 failures vs repo BP-SF     53  (-13.2%)  fixed 7, broken 0, p = 0.0156
+       head to head:  idea                                   34 failures vs this control     46  (-26.1%)  fixed 12, broken 0, p = 0.000488
+  authors' BP-OSD (ldpc, 1000 steps + OSD-CS 10)       answered  25, right  16/25; extra BP steps per touched shot       0 (per shot over all shots 0.00), wait 0
+       whole decoder: control                                37 failures vs repo BP-SF     53  (-30.2%)  fixed 16, broken 0, p = 3.05e-05
+       head to head:  idea                                   34 failures vs this control     37  (-8.1%)  fixed 6, broken 3, p = 0.508
+  (c) OSD-0, first attempt's beliefs                   answered  25, right  14/25; extra BP steps per touched shot       0 (per shot over all shots 0.00), wait 0
+       whole decoder: control                                39 failures vs repo BP-SF     53  (-26.4%)  fixed 14, broken 0, p = 0.000122
+       head to head:  idea                                   34 failures vs this control     39  (-12.8%)  fixed 5, broken 0, p = 0.0625
+  OSD + all singles, first attempt's beliefs           answered  25, right  15/25; extra BP steps per touched shot       0 (per shot over all shots 0.00), wait 0
+       whole decoder: control                                38 failures vs repo BP-SF     53  (-28.3%)  fixed 15, broken 0, p = 6.1e-05
+       head to head:  idea                                   34 failures vs this control     38  (-10.5%)  fixed 5, broken 1, p = 0.219
+  ldpc BP-OSD time per shot: 1043 ms

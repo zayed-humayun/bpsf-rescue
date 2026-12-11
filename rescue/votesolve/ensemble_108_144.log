@@ -1,0 +1,24 @@
+code 108, p=0.003, seed 1: 134 no-answer shots; right answers when the cheapest answer over several solves (each + all singles) is returned
+  vote order alone (A1)                                              solves   1   right  117   wrong but cheaper than the truth 2
+  vote order + BP-OSD's order (A1, A0)                               solves   2   right  118   wrong but cheaper than the truth 2
+  vote order + mean fault probability (A1, B6)                       solves   2   right  119   wrong but cheaper than the truth 3
+  vote order + anchored (A1, G1)                                     solves   2   right  117   wrong but cheaper than the truth 2
+  vote order + clipped beliefs + mean probability (A1, B5 +-2, B6)   solves   3   right  119   wrong but cheaper than the truth 3
+  five orders (A1, A0, B6, G1, D3)                                   solves   5   right  122   wrong but cheaper than the truth 3
+  every ordering in the ablation table                               solves  28   right  124   wrong but cheaper than the truth 5
+code 144, p=0.003, seed 1: 40 no-answer shots; right answers when the cheapest answer over several solves (each + all singles) is returned
+  vote order alone (A1)                                              solves   1   right   34   wrong but cheaper than the truth 0
+  vote order + BP-OSD's order (A1, A0)                               solves   2   right   34   wrong but cheaper than the truth 0
+  vote order + mean fault probability (A1, B6)                       solves   2   right   37   wrong but cheaper than the truth 0
+  vote order + anchored (A1, G1)                                     solves   2   right   34   wrong but cheaper than the truth 0
+  vote order + clipped beliefs + mean probability (A1, B5 +-2, B6)   solves   3   right   38   wrong but cheaper than the truth 0
+  five orders (A1, A0, B6, G1, D3)                                   solves   5   right   37   wrong but cheaper than the truth 0
+  every ordering in the ablation table                               solves  28   right   39   wrong but cheaper than the truth 0
+code 72, p=0.003, seed 1: 352 no-answer shots; right answers when the cheapest answer over several solves (each + all singles) is returned
+  vote order alone (A1)                                              solves   1   right  160   wrong but cheaper than the truth 61
+  vote order + BP-OSD's order (A1, A0)                               solves   2   right  169   wrong but cheaper than the truth 70
+  vote order + mean fault probability (A1, B6)                       solves   2   right  180   wrong but cheaper than the truth 76
+  vote order + anchored (A1, G1)                                     solves   2   right  164   wrong but cheaper than the truth 68
+  vote order + clipped beliefs + mean probability (A1, B5 +-2, B6)   solves   3   right  180   wrong but cheaper than the truth 77
+  five orders (A1, A0, B6, G1, D3)                                   solves   5   right  190   wrong but cheaper than the truth 85
+  every ordering in the ablation table                               solves  23   right  208   wrong but cheaper than the truth 90

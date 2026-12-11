@@ -1,0 +1,59 @@
+=== [[108]] p=0.003, 40000 shots, seed 1: 3824 hard shots, 134 no-answer shots ===
+recorded BP-SF work per shot: {'runs': 10.56, 'steps': 779.01, 'wait_mean': 29.08, 'wait_p99': 121.0, 'wait_p999': 200.0}
+
+BP1000+OSD (ldpc package), all 40000 shots: check against the repository's BP:
+  shots converging within 100 steps: ldpc 36176, record 36176, same set: True; same step count on them: True; identical answer on them: 36176 of 36176
+  BP converged within 1000 steps on 38432 shots; OSD called on 1568 (3.92% of shots); mean BP steps per shot 73.2; hard shots that converge between 101 and 1000 steps: 2256 of 3824
+  wall time per shot (this machine, loaded): converged 4.1 ms, not converged (1000 BP steps + OSD) 200 ms
+  converged-but-wrong: 1 (of which converged within 100 steps: 0); OSD-10 answers wrong: 195 of 1568; OSD-0 answers wrong: 412
+  on the 134 no-answer shots of BP-SF: BP1000 converged on 2, BP1000+OSD-10 right on 87, BP1000+OSD-0 right on 53
+  on the 3690 hard shots BP-SF answered: BP-SF (repository rule) wrong 22, BP1000+OSD-10 wrong 149
+
+(BP100+OSD as a complete decoder: not run)
+BP100+OSD on the 134 no-answer shots only (OSD ordered by the first attempt's 100-step beliefs): OSD-0 right on 47, OSD-10 right on 83; wall per shot 114 ms
+
+BP-SF with more of its own effort, on the 134 no-answer shots only:
+  (flip sets of wave 2 / wave 3 that repeat a wave-1 set, mean per shot: 2.2 / 2.2 of 100)
+  2nd wave of 100 retries: answered 34 of 134; right: repository rule 32, lowest cost 33, perfect picker 33 | extra per touched shot: 100 runs, 9974 steps; per shot over all shots: 0.335 runs, 33.4 steps | added wait on a touched shot (parallel): mean 86, max 100 steps 
+  3rd wave alone (another seed): answered 52 of 134; right: repository rule 47, lowest cost 47, perfect picker 48 | extra per touched shot: 100 runs, 9967 steps; per shot over all shots: 0.335 runs, 33.4 steps | added wait on a touched shot (parallel): mean 77, max 100 steps 
+  2nd and 3rd wave (200 retries): answered 62 of 134; right: repository rule 58, lowest cost 59, perfect picker 59 | extra per touched shot: 200 runs, 19941 steps; per shot over all shots: 0.670 runs, 66.8 steps | added wait on a touched shot (parallel): mean 72, max 100 steps (both waves launched together)
+  same 101 runs continued to 200 steps: answered 26 of 134; right: repository rule 24, lowest cost 24, perfect picker 24 | extra per touched shot: 0 runs, 10088 steps; per shot over all shots: 0.000 runs, 33.8 steps | added wait on a touched shot (parallel): mean 89, max 100 steps (no new runs: the 101 runs just go on)
+  same 101 runs continued to 400 steps: answered 48 of 134; right: repository rule 47, lowest cost 47, perfect picker 47 | extra per touched shot: 0 runs, 30207 steps; per shot over all shots: 0.000 runs, 101.2 steps | added wait on a touched shot (parallel): mean 232, max 300 steps (no new runs: the 101 runs just go on)
+  first attempt alone continued to 1000 steps: converged on 2 of 134, right 2; within 200 steps 0, within 400 steps 0
+  spread over single fresh waves [2, 3, 4, 5]: answered [34, 52, 44, 48] (mean 44.5), right by repository rule [32, 47, 39, 40] (mean 39.5), right by lowest cost [33, 47, 39, 42] (mean 40.2) of 134
+  waves 2 to 5 (400 retries): answered 83 of 134; right: repository rule 74, lowest cost 75, perfect picker 76 | extra per touched shot: 400 runs, 39875 steps; per shot over all shots: 1.340 runs, 133.6 steps | added wait on a touched shot (parallel): mean 58, max 100 steps (all waves launched together)
+  2nd+3rd wave AND the 101 runs continued to 400 steps: answered 75 of 134; right: repository rule 72, lowest cost 72, perfect picker 72 | extra per touched shot: 200 runs, 50148 steps; per shot over all shots: 0.670 runs, 168.0 steps | added wait on a touched shot (parallel): mean 163, max 300 steps 
+
+Exact minimum-cost answers (integer programming, 60 s limit) on no-answer shots: tried 67 of 134: answer found 67, PROVEN optimal 62, proven and in the right class 60, any returned answer in the right class 64
+  of the proven ones: 10 have exactly the true error's cost, 52 are cheaper than the true error (wrong class among those: 2); solve time: median 7.3 s, mean 14.3 s, max 60.1 s
+  on the same 67 shots: BP1000+OSD-10 right on 44, BP1000+OSD-10 answer has the proven minimum cost on 7
+  not all no-answer shots were tried; scaling 64/67 to all 134 no-answer shots would give about 28 failures for 'BP-SF, then exact minimum cost on no-answer shots' (an estimate, not a count)
+
+SUMMARY TABLE [[108]] p=0.003, 40000 shots (seed 1). Every row is paired, on the same shots, against
+BP-SF repository rule (156 failures) and against BP-SF lowest-cost rule (149 failures). p = exact two-sided p-value.
+decoder                                                                         fail |  change fixed broken        p | fixed broken        p | runs/shot steps/shot  note
+                                                                                     |   vs BP-SF repository rule    | vs BP-SF lowest cost  |
+plain BP, 100 steps (first attempt only)                                        3824 | +2351.3%     0   3668        0 |     0   3675        0 |      1.00       27.9  
+BP-SF, repository rule (first converged retry) = BASELINE                        156 |   +0.0%     0      0        1 |     1      8    0.039 |     10.56      779.0  
+BP-SF, lowest-cost converged retry                                               149 |   -4.5%     8      1    0.039 |     0      0        1 |     10.56      779.0  
+BP-SF, perfect picker (bound, uses truth)                                        141 |   -9.6%    15      0  6.1e-05 |     8      0   0.0078 |     10.56      779.0  
+plain BP, 1000 steps (no OSD; ldpc package)                                     1569 | +905.8%     5   1418        0 |     4   1424        0 |      1.00       73.2  
+BP1000 + OSD-0                                                                   413 | +164.7%    59    316  1.4e-43 |    56    320  4.8e-46 |      1.00       73.2  + OSD-0 solve on 3.92% of shots
+BP1000 + OSD-10 (osd_cs) = the authors' BP-OSD baseline                          196 |  +25.6%    98    138    0.011 |    95    142   0.0027 |      1.00       73.2  + OSD-10 solve on 3.92% of shots
+BP-SF, then BP1000+OSD-10 on its no-answer shots                                  69 |  -55.8%    87      0  1.3e-26 |    88      8  3.7e-18 |     10.56      782.3  + OSD-10 solve on 0.33% of shots
+BP-SF, then OSD-0 from the first attempt's beliefs on its no-answer shots        109 |  -30.1%    47      0  1.4e-14 |    48      8  4.7e-08 |     10.56      779.0  + OSD-0 solve on 0.34% of shots
+BP-SF, then OSD-10 from the first attempt's beliefs on its no-answer shots        73 |  -53.2%    83      0  2.1e-25 |    84      8  4.1e-17 |     10.56      779.0  + OSD-10 solve on 0.34% of shots
+BP-SF + 2nd wave of 100 retries [repository rule]                                124 |  -20.5%    32      0  4.7e-10 |    33      8  0.00011 |     10.90      812.4  
+BP-SF(lowest cost) + 2nd wave of 100 retries [lowest cost]                       116 |  -25.6%    41      1    2e-11 |    33      0  2.3e-10 |     10.90      812.4  
+BP-SF + 3rd wave alone (another seed) [repository rule]                          109 |  -30.1%    47      0  1.4e-14 |    48      8  4.7e-08 |     10.90      812.4  
+BP-SF(lowest cost) + 3rd wave alone (another seed) [lowest cost]                 102 |  -34.6%    55      1  1.6e-15 |    47      0  1.4e-14 |     10.90      812.4  
+BP-SF + 2nd and 3rd wave (200 retries) [repository rule]                          98 |  -37.2%    58      0  6.9e-18 |    59      8    1e-10 |     11.23      845.8  (both waves launched together)
+BP-SF(lowest cost) + 2nd and 3rd wave (200 retries) [lowest cost]                 90 |  -42.3%    67      1  4.7e-19 |    59      0  3.5e-18 |     11.23      845.8  (both waves launched together)
+BP-SF + same 101 runs continued to 200 steps [repository rule]                   132 |  -15.4%    24      0  1.2e-07 |    25      8   0.0046 |     10.56      812.8  (no new runs: the 101 runs just go on)
+BP-SF(lowest cost) + same 101 runs continued to 200 steps [lowest cost]          125 |  -19.9%    32      1  7.9e-09 |    24      0  1.2e-07 |     10.56      812.8  (no new runs: the 101 runs just go on)
+BP-SF + same 101 runs continued to 400 steps [repository rule]                   109 |  -30.1%    47      0  1.4e-14 |    48      8  4.7e-08 |     10.56      880.2  (no new runs: the 101 runs just go on)
+BP-SF(lowest cost) + same 101 runs continued to 400 steps [lowest cost]          102 |  -34.6%    55      1  1.6e-15 |    47      0  1.4e-14 |     10.56      880.2  (no new runs: the 101 runs just go on)
+BP-SF + waves 2 to 5 (400 retries) [repository rule]                              82 |  -47.4%    74      0  1.1e-22 |    75      8  9.1e-15 |     11.90      912.6  (all waves launched together)
+BP-SF(lowest cost) + waves 2 to 5 (400 retries) [lowest cost]                     74 |  -52.6%    83      1  8.8e-24 |    75      0  5.3e-23 |     11.90      912.6  (all waves launched together)
+BP-SF + 2nd+3rd wave AND the 101 runs continued to 400 steps [repository rule]    84 |  -46.2%    72      0  4.2e-22 |    73      8    3e-14 |     11.23      947.0  
+BP-SF(lowest cost) + 2nd+3rd wave AND the 101 runs continued to 400 steps [lowest cost]    77 |  -50.6%    80      1  6.8e-23 |    72      0  4.2e-22 |     11.23      947.0  

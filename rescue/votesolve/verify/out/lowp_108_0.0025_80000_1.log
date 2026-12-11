@@ -1,0 +1,19 @@
+
+=== 108 p=0.0025, 80,000 shots, seed 1 (LEAN record: fail_mincost not available) ===
+repository BP-SF: 106 failures; hard shots 4116; no-answer shots 82 (0.102% of shots); pass A done on 82, pass B on 0
+checks: flip sets regenerated identically on 82/82; retries that converged on regeneration: 0; developer's solver gives the same answer on 82/82 (same class 82)
+
+WHOLE DECODER, repository rule on untouched shots; no-answer shots handled by:
+  right   61/82   vote + all singles                     45 failures vs repo BP-SF    106  (-57.5%)  fixed 61, broken 0, p = 8.67e-19
+  right   38/82   vote plain                             68 failures vs repo BP-SF    106  (-35.8%)  fixed 38, broken 0, p = 7.28e-12
+  right   62/82   vote (first 20 retries) + all singles     44 failures vs repo BP-SF    106  (-58.5%)  fixed 62, broken 0, p = 4.34e-19
+  right   28/82   OSD-0, first attempt's beliefs         78 failures vs repo BP-SF    106  (-26.4%)  fixed 28, broken 0, p = 7.45e-09
+  right   52/82   OSD + all singles, first attempt's beliefs     54 failures vs repo BP-SF    106  (-49.1%)  fixed 52, broken 0, p = 4.44e-16
+  head to head (same shots):
+                  idea vs vote plain                     45 failures vs it     68  (-33.8%)  fixed 26, broken 3, p = 1.52e-05
+                  idea vs vote (first 20 retries) + all singles     45 failures vs it     44  (+2.3%)  fixed 6, broken 7, p = 1
+                  idea vs OSD-0, first attempt's beliefs     45 failures vs it     78  (-42.3%)  fixed 37, broken 4, p = 1.03e-07
+                  idea vs OSD + all singles, first attempt's beliefs     45 failures vs it     54  (-16.7%)  fixed 18, broken 9, p = 0.122
+  idea's wrong answers: 21; of these 1 cost LESS than the true faults (analysis only)
+  solve: matrix 594 x 5508; columns looked at median 4884 (min 2896, max 5247); candidates 4918; my solve+search median 62 ms; BP in the same process 0.166 ms per step -> solve = 377 BP steps
+  faults with a vote: median 284; switched column position: median 390, plain answer kept on 5 shots

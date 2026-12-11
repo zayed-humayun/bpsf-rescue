@@ -1,0 +1,19 @@
+
+=== 108 p=0.003, 40,000 shots, seed 3 (LEAN record: fail_mincost not available) ===
+repository BP-SF: 170 failures; hard shots 4005; no-answer shots 148 (0.370% of shots); pass A done on 148, pass B on 0
+checks: flip sets regenerated identically on 148/148; retries that converged on regeneration: 0; developer's solver gives the same answer on 147/148 (same class 147)
+
+WHOLE DECODER, repository rule on untouched shots; no-answer shots handled by:
+  right  119/148  vote + all singles                     51 failures vs repo BP-SF    170  (-70.0%)  fixed 119, broken 0, p = 3.01e-36
+  right   64/148  vote plain                            106 failures vs repo BP-SF    170  (-37.6%)  fixed 64, broken 0, p = 1.08e-19
+  right  114/148  vote (first 20 retries) + all singles     56 failures vs repo BP-SF    170  (-67.1%)  fixed 114, broken 0, p = 9.63e-35
+  right   57/148  OSD-0, first attempt's beliefs        113 failures vs repo BP-SF    170  (-33.5%)  fixed 57, broken 0, p = 1.39e-17
+  right   89/148  OSD + all singles, first attempt's beliefs     81 failures vs repo BP-SF    170  (-52.4%)  fixed 89, broken 0, p = 3.23e-27
+  head to head (same shots):
+                  idea vs vote plain                     51 failures vs it    106  (-51.9%)  fixed 57, broken 2, p = 6.14e-15
+                  idea vs vote (first 20 retries) + all singles     51 failures vs it     56  (-8.9%)  fixed 13, broken 8, p = 0.383
+                  idea vs OSD-0, first attempt's beliefs     51 failures vs it    113  (-54.9%)  fixed 65, broken 3, p = 3.56e-16
+                  idea vs OSD + all singles, first attempt's beliefs     51 failures vs it     81  (-37.0%)  fixed 33, broken 3, p = 2.27e-07
+  idea's wrong answers: 29; of these 3 cost LESS than the true faults (analysis only)
+  solve: matrix 594 x 5508; columns looked at median 4886 (min 2887, max 5156); candidates 4918; my solve+search median 65 ms; BP in the same process 0.165 ms per step -> solve = 397 BP steps
+  faults with a vote: median 304; switched column position: median 398, plain answer kept on 10 shots

@@ -1,0 +1,95 @@
+=== 72 p=0.002, 300,000 shots; hard shots 3161 (1.1%), no-answer shots 38; BP-SF work per shot 1.21 runs, 19 steps, wait mean 7.62
+
+--- reference ---
+repository BP-SF (first converged retry)                   fails   969 | vs BP-SF 969 (+0.0%) fixed   0 broken   0 p=1 | vs lowest-cost 854 fixed  41 broken 156 p=5.4e-17
+        work/shot:   1.21 runs (+0.00),    18.7 steps (+0.0); wait mean   7.62 (+0.00), p99 101, p99.9 112, max 200; hard shots: 21.0 runs, 1163 steps
+        serial machine (retries one by one, stop at the first converged; only meaningful with the repository rule): 1.027 runs (+0.000), 9.4 steps (+0.0)
+        answers by source (count, of which wrong class): none 38 (38), retry 3123 (400)
+BP-SF, lowest-cost retry                                   fails   854 | vs BP-SF 969 (-11.9%) fixed 156 broken  41 p=5.4e-17 | vs lowest-cost 854 fixed   0 broken   0 p=1
+        work/shot:   1.21 runs (+0.00),    18.7 steps (+0.0); wait mean   7.62 (+0.00), p99 101, p99.9 112, max 200; hard shots: 21.0 runs, 1163 steps
+        serial machine (retries one by one, stop at the first converged; only meaningful with the repository rule): 1.027 runs (+0.000), 9.4 steps (+0.0)
+        answers by source (count, of which wrong class): none 38 (38), retry 3123 (285)
+
+--- SAFEST: BP-SF unchanged, FINISH only when nothing converged ---
+    (rule 'cost': run all rounds, lowest-cost answer; rule 'stage': stop after the first round that gives an answer)
+repository BP-SF + rescue all guesses, L100, 3 rounds, cos fails   955 | vs BP-SF 969 (-1.4%) fixed  14 broken   0 p=0.00012 | vs lowest-cost 854 fixed  55 broken 156 p=2.2e-12
+        work/shot:   1.22 runs (+0.01),    19.3 steps (+0.6); wait mean   7.66 (+0.04), p99 101, p99.9 112, max 500; hard shots: 21.6 runs, 1216 steps
+        serial machine (retries one by one, stop at the first converged; only meaningful with the repository rule): 1.033 runs (+0.007), 10.0 steps (+0.6)
+        answers by source (count, of which wrong class): rescue 38 (24), retry 3123 (400)
+lowest-cost BP-SF + rescue all guesses, L100, 3 rounds, co fails   840 | vs BP-SF 969 (-13.3%) fixed 170 broken  41 p=7.3e-20 | vs lowest-cost 854 fixed  14 broken   0 p=0.00012
+        work/shot:   1.22 runs (+0.01),    19.3 steps (+0.6); wait mean   7.66 (+0.04), p99 101, p99.9 112, max 500; hard shots: 21.6 runs, 1216 steps
+        serial machine (retries one by one, stop at the first converged; only meaningful with the repository rule): 1.033 runs (+0.007), 10.0 steps (+0.6)
+        answers by source (count, of which wrong class): rescue 38 (24), retry 3123 (285)
+repository BP-SF + rescue all guesses, L100, 3 rounds, sta fails   955 | vs BP-SF 969 (-1.4%) fixed  14 broken   0 p=0.00012 | vs lowest-cost 854 fixed  55 broken 156 p=2.2e-12
+        work/shot:   1.21 runs (+0.00),    19.0 steps (+0.2); wait mean   7.64 (+0.01), p99 101, p99.9 112, max 400; hard shots: 21.3 runs, 1186 steps
+        serial machine (retries one by one, stop at the first converged; only meaningful with the repository rule): 1.029 runs (+0.003), 9.7 steps (+0.2)
+        answers by source (count, of which wrong class): rescue 38 (24), retry 3123 (400)
+lowest-cost BP-SF + rescue all guesses, L100, 3 rounds, st fails   840 | vs BP-SF 969 (-13.3%) fixed 170 broken  41 p=7.3e-20 | vs lowest-cost 854 fixed  14 broken   0 p=0.00012
+        work/shot:   1.21 runs (+0.00),    19.0 steps (+0.2); wait mean   7.64 (+0.01), p99 101, p99.9 112, max 400; hard shots: 21.3 runs, 1186 steps
+        serial machine (retries one by one, stop at the first converged; only meaningful with the repository rule): 1.029 runs (+0.003), 9.7 steps (+0.2)
+        answers by source (count, of which wrong class): rescue 38 (24), retry 3123 (285)
+repository BP-SF + rescue 20 guesses, L100, 3 rounds, cost fails   955 | vs BP-SF 969 (-1.4%) fixed  14 broken   0 p=0.00012 | vs lowest-cost 854 fixed  55 broken 156 p=2.2e-12
+        work/shot:   1.22 runs (+0.01),    19.3 steps (+0.5); wait mean   7.66 (+0.04), p99 101, p99.9 112, max 500; hard shots: 21.6 runs, 1213 steps
+        serial machine (retries one by one, stop at the first converged; only meaningful with the repository rule): 1.033 runs (+0.006), 10.0 steps (+0.5)
+        answers by source (count, of which wrong class): rescue 38 (24), retry 3123 (400)
+lowest-cost BP-SF + rescue 20 guesses, L100, 3 rounds, cos fails   840 | vs BP-SF 969 (-13.3%) fixed 170 broken  41 p=7.3e-20 | vs lowest-cost 854 fixed  14 broken   0 p=0.00012
+        work/shot:   1.22 runs (+0.01),    19.3 steps (+0.5); wait mean   7.66 (+0.04), p99 101, p99.9 112, max 500; hard shots: 21.6 runs, 1213 steps
+        serial machine (retries one by one, stop at the first converged; only meaningful with the repository rule): 1.033 runs (+0.006), 10.0 steps (+0.5)
+        answers by source (count, of which wrong class): rescue 38 (24), retry 3123 (285)
+repository BP-SF + rescue all guesses, L20, 5 rounds, cost fails   951 | vs BP-SF 969 (-1.9%) fixed  18 broken   0 p=7.6e-06 | vs lowest-cost 854 fixed  59 broken 156 p=2.7e-11
+        work/shot:   1.22 runs (+0.01),    18.9 steps (+0.2); wait mean   7.64 (+0.01), p99 101, p99.9 112, max 300; hard shots: 21.9 runs, 1180 steps
+        serial machine (retries one by one, stop at the first converged; only meaningful with the repository rule): 1.036 runs (+0.010), 9.6 steps (+0.2)
+        answers by source (count, of which wrong class): rescue 38 (20), retry 3123 (400)
+lowest-cost BP-SF + rescue all guesses, L20, 5 rounds, cos fails   836 | vs BP-SF 969 (-13.7%) fixed 174 broken  41 p=1.1e-20 | vs lowest-cost 854 fixed  18 broken   0 p=7.6e-06
+        work/shot:   1.22 runs (+0.01),    18.9 steps (+0.2); wait mean   7.64 (+0.01), p99 101, p99.9 112, max 300; hard shots: 21.9 runs, 1180 steps
+        serial machine (retries one by one, stop at the first converged; only meaningful with the repository rule): 1.036 runs (+0.010), 9.6 steps (+0.2)
+        answers by source (count, of which wrong class): rescue 38 (20), retry 3123 (285)
+repository BP-SF + rescue all guesses, L100, 1 rounds, cos fails   956 | vs BP-SF 969 (-1.3%) fixed  13 broken   0 p=0.00024 | vs lowest-cost 854 fixed  54 broken 156 p=1.1e-12
+        work/shot:   1.21 runs (+0.00),    19.0 steps (+0.2); wait mean   7.64 (+0.01), p99 101, p99.9 112, max 300; hard shots: 21.3 runs, 1185 steps
+        serial machine (retries one by one, stop at the first converged; only meaningful with the repository rule): 1.029 runs (+0.003), 9.7 steps (+0.2)
+        answers by source (count, of which wrong class): none 2 (2), rescue 36 (23), retry 3123 (400)
+lowest-cost BP-SF + rescue all guesses, L100, 1 rounds, co fails   841 | vs BP-SF 969 (-13.2%) fixed 169 broken  41 p=1.2e-19 | vs lowest-cost 854 fixed  13 broken   0 p=0.00024
+        work/shot:   1.21 runs (+0.00),    19.0 steps (+0.2); wait mean   7.64 (+0.01), p99 101, p99.9 112, max 300; hard shots: 21.3 runs, 1185 steps
+        serial machine (retries one by one, stop at the first converged; only meaningful with the repository rule): 1.029 runs (+0.003), 9.7 steps (+0.2)
+        answers by source (count, of which wrong class): none 2 (2), rescue 36 (23), retry 3123 (285)
+
+--- 4a. What does finishing the FIRST ATTEMPT give on every hard shot? ---
+limit 100, 1 round(s): answers  1746 of 3161 hard shots (55%), wrong class 231 (13.23%) | on the 1742 shots BP-SF also answers: early wrong 229, BP-SF wrong 162 (repo rule) / 105 (lowest cost), same class as repo rule 1512, as lowest cost 1540 | no-answer shots answered early: 4 (2 right) | chain steps mean 54
+accuracy of early answers by how they were obtained (limit 100, up to 3 rounds):
+   converged in round 1: 1746 answers, 231 wrong
+   round 1 in 1-5 steps: 768 answers, 61 wrong
+   round 1 in 6-10 steps: 270 answers, 41 wrong
+   round 1 in 11-20 steps: 240 answers, 38 wrong
+   round 1 in 21-50 steps: 282 answers, 48 wrong
+   round 1 in 51-100 steps: 186 answers, 43 wrong
+   first attempt left 1-2 checks unsatisfied: 31 hard shots, 30 answered, 0 wrong
+   first attempt left 3-4 checks unsatisfied: 305 hard shots, 238 answered, 11 wrong
+   first attempt left 5-8 checks unsatisfied: 1078 hard shots, 726 answered, 82 wrong
+   first attempt left 9-16 checks unsatisfied: 1386 hard shots, 673 answered, 116 wrong
+   first attempt left 17-999 checks unsatisfied: 361 hard shots, 79 answered, 22 wrong
+
+--- 4b. Schedules with early finishing (rescue = all guesses, limit 100, 3 rounds) ---
+EARLY-RETURN: finish 1st attempt (L100, R1); else BP-SF lo fails   964 | vs BP-SF 969 (-0.5%) fixed 162 broken 157 p=0.82 | vs lowest-cost 854 fixed  35 broken 145 p=4.1e-17
+        work/shot:   1.11 runs (-0.10),    14.5 steps (-4.2); wait mean   8.20 (+0.58), p99 101, p99.9 209, max 600; hard shots: 11.5 runs, 761 steps
+        serial machine (retries one by one, stop at the first converged; only meaningful with the repository rule): 1.032 runs (+0.005), 9.9 steps (+0.4)
+        answers by source (count, of which wrong class): early 1746 (231), rescue 34 (22), retry 1381 (180)
+EARLY-RETURN (L100, R1), retries picked by repository rule fails  1022 | vs BP-SF 969 (+5.5%) fixed  78 broken 131 p=0.0003 | vs lowest-cost 854 fixed  61 broken 229 p=4.8e-24
+        work/shot:   1.11 runs (-0.10),    14.5 steps (-4.2); wait mean   8.20 (+0.58), p99 101, p99.9 209, max 600; hard shots: 11.5 runs, 761 steps
+        serial machine (retries one by one, stop at the first converged; only meaningful with the repository rule): 1.032 runs (+0.005), 9.9 steps (+0.4)
+        answers by source (count, of which wrong class): early 1746 (231), rescue 34 (22), retry 1381 (238)
+POOL: retries + finished 1st attempt (L100, R1), lowest co fails   837 | vs BP-SF 969 (-13.6%) fixed 174 broken  42 p=2.8e-20 | vs lowest-cost 854 fixed  20 broken   3 p=0.00049
+        work/shot:   1.23 runs (+0.02),    19.8 steps (+1.1); wait mean   8.16 (+0.54), p99 103, p99.9 200, max 500; hard shots: 22.6 runs, 1266 steps
+        serial machine (retries one by one, stop at the first converged; only meaningful with the repository rule): 1.043 runs (+0.016), 10.5 steps (+1.1)
+        answers by source (count, of which wrong class): early 395 (15), rescue 34 (22), retry 2732 (269)
+CONCURRENT: retries and the residual run (L100, R1) start  fails   865 | vs BP-SF 969 (-10.7%) fixed 173 broken  69 p=1.7e-11 | vs lowest-cost 854 fixed  28 broken  39 p=0.22
+        work/shot:   1.23 runs (+0.02),    15.8 steps (-2.9); wait mean   8.16 (+0.53), p99 101, p99.9 200, max 500; hard shots: 22.6 runs, 885 steps
+        serial machine (retries one by one, stop at the first converged; only meaningful with the repository rule): 1.032 runs (+0.005), 9.9 steps (+0.4)
+        answers by source (count, of which wrong class): early 779 (63), rescue 34 (22), retry 2348 (249)
+EARLY-RETURN (L100, R1) without any rescue                 fails   976 | vs BP-SF 969 (+0.7%) fixed 150 broken 157 p=0.73 | vs lowest-cost 854 fixed  23 broken 145 p=7.7e-23
+        work/shot:   1.10 runs (-0.11),    14.0 steps (-4.7); wait mean   8.17 (+0.54), p99 101, p99.9 209, max 300; hard shots: 11.0 runs, 712 steps
+        serial machine (retries one by one, stop at the first converged; only meaningful with the repository rule): 1.026 runs (-0.001), 9.3 steps (-0.1)
+        answers by source (count, of which wrong class): early 1746 (231), none 34 (34), retry 1381 (180)
+EARLY-RETURN (L100, R1) only if the residual run took <= 2 fails   901 | vs BP-SF 969 (-7.0%) fixed 167 broken  99 p=3.6e-05 | vs lowest-cost 854 fixed  29 broken  76 p=5.1e-06
+        work/shot:   1.14 runs (-0.07),    16.0 steps (-2.7); wait mean   8.21 (+0.59), p99 101, p99.9 209, max 600; hard shots: 14.5 runs, 905 steps
+        serial machine (retries one by one, stop at the first converged; only meaningful with the repository rule): 1.035 runs (+0.009), 10.1 steps (+0.6)
+        answers by source (count, of which wrong class): early 1278 (140), rescue 34 (22), retry 1849 (208)

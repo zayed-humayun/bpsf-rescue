@@ -1,0 +1,24 @@
+=== 108 p=0.003 seed 1: 134 no-answer shots; stored finished answers checked: 496, bad: 0; rescue answered 113, right 83, wrong 30
+SAFEST vs repository BP-SF               73 failures vs BP-SF    156  (-53.2%)  fixed 83, broken 0, p = 2.07e-25
+SAFEST vs lowest-cost BP-SF              73 failures vs mincost    149  (-51.0%)  fixed 84, broken 8, p = 4.14e-17
+BEST vs repository BP-SF                 66 failures vs BP-SF    156  (-57.7%)  fixed 91, broken 1, p = 3.76e-26
+BEST vs lowest-cost BP-SF                66 failures vs mincost    149  (-55.7%)  fixed 83, broken 0, p = 2.07e-25
+extra work per shot (all shots): +0.978 runs, +96.9 steps, wait +1.00 | per no-answer shot: 292 runs, 28911 steps | BP-SF itself: 10.56 runs, 779.0 steps, wait 29.08
+=== 144 p=0.003 seed 1: 40 no-answer shots; stored finished answers checked: 316, bad: 0; rescue answered 38, right 35, wrong 3
+SAFEST vs repository BP-SF               12 failures vs BP-SF     47  (-74.5%)  fixed 35, broken 0, p = 5.82e-11
+SAFEST vs lowest-cost BP-SF              12 failures vs mincost     46  (-73.9%)  fixed 35, broken 1, p = 1.08e-09
+BEST vs repository BP-SF                 11 failures vs BP-SF     47  (-76.6%)  fixed 36, broken 0, p = 2.91e-11
+BEST vs lowest-cost BP-SF                11 failures vs mincost     46  (-76.1%)  fixed 35, broken 0, p = 5.82e-11
+extra work per shot (all shots): +0.587 runs, +57.5 steps, wait +0.60 | per no-answer shot: 293 runs, 28753 steps | BP-SF itself: 13.53 runs, 961.3 steps, wait 37.47
+=== 72 p=0.003 seed 1: 352 no-answer shots; stored finished answers checked: 2634, bad: 0; rescue answered 348, right 126, wrong 222
+SAFEST vs repository BP-SF             2479 failures vs BP-SF   2605  (-4.8%)  fixed 126, broken 0, p = 2.35e-38
+SAFEST vs lowest-cost BP-SF            2479 failures vs mincost   2349  (+5.5%)  fixed 277, broken 407, p = 7.55e-07
+BEST vs repository BP-SF               2223 failures vs BP-SF   2605  (-14.7%)  fixed 533, broken 151, p = 8.18e-51
+BEST vs lowest-cost BP-SF              2223 failures vs mincost   2349  (-5.4%)  fixed 126, broken 0, p = 2.35e-38
+extra work per shot (all shots): +0.128 runs, +11.5 steps, wait +0.70 | per no-answer shot: 55 runs, 4889 steps | BP-SF itself: 1.96 runs, 77.9 steps, wait 16.00
+=== 72 p=0.002 seed 1: 38 no-answer shots; stored finished answers checked: 370, bad: 0; rescue answered 38, right 14, wrong 24
+SAFEST vs repository BP-SF              955 failures vs BP-SF    969  (-1.4%)  fixed 14, broken 0, p = 0.000122
+SAFEST vs lowest-cost BP-SF             955 failures vs mincost    854  (+11.8%)  fixed 55, broken 156, p = 2.19e-12
+BEST vs repository BP-SF                840 failures vs BP-SF    969  (-13.3%)  fixed 170, broken 41, p = 7.33e-20
+BEST vs lowest-cost BP-SF               840 failures vs mincost    854  (-1.6%)  fixed 14, broken 0, p = 0.000122
+extra work per shot (all shots): +0.007 runs, +0.6 steps, wait +0.04 | per no-answer shot: 52 runs, 4432 steps | BP-SF itself: 1.21 runs, 18.7 steps, wait 7.62

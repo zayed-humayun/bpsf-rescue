@@ -1,0 +1,59 @@
+code 108, p=0.003, 40,000 shots (seed 1): BP-SF fails 156 times (repository rule), 149 (lowest-cost rule); no-answer shots: 134, cached 134
+Numbers are no-answer shots answered in the TRUE class ('right'); every variant answers every shot.
+'whole' = whole-decoder failures if the no-answer shots are handled this way (repository rule elsewhere).
+'cheaper' = wrong answers that cost LESS than the true faults (a better search cannot fix those).
+
+TABLE 1: orderings. Each is solved plainly and with the all-singles search.
+ordering                                                                     plain whole  +all singles whole vs BP-SF cheaper
+A0 CONTROL: first attempt's beliefs (BP-OSD's order)                            47   109            83    73     -53%       1
+A1 votes of all attempts                                                        63    93           117    39     -75%       2
+A2 votes of first attempt + first 20 retries                                    65    91           103    53     -66%       3
+A3 summed beliefs of all attempts (scout's sign rule)                           55   101           100    56     -64%       3
+A4 votes, ties by summed beliefs (scout's sign rule)                            63    93           110    46     -71%       3
+B1 votes weighted 1/(1+unsatisfied checks)                                      66    90           116    40     -74%       3
+B2 votes weighted exp(-unsatisfied/4)                                           64    92           107    49     -69%       5
+B3 votes of the 5 attempts with fewest unsatisfied checks                       59    97            98    58     -63%       2
+B3 votes of the 20 attempts with fewest unsatisfied checks                      60    96            99    57     -63%       3
+B4 summed beliefs of all attempts (sign flipped on assumed faults)              55   101            98    58     -63%       4
+B5 summed beliefs clipped to +-2                                                62    94           115    41     -74%       2
+B5 summed beliefs clipped to +-10                                               62    94           110    46     -71%       4
+B6 mean fault probability over attempts                                         62    94           115    41     -74%       2
+B7 votes, then mean fault probability inside a tie                              60    96           113    43     -72%       3
+C1 votes of first attempt + first 0 retries                                     47   109            83    73     -53%       1
+C1 votes of first attempt + first 5 retries                                     53   103            97    59     -62%       1
+C1 votes of first attempt + first 10 retries                                    57    99            95    61     -61%       1
+C1 votes of first attempt + first 20 retries                                    65    91           103    53     -66%       3
+C1 votes of first attempt + first 50 retries                                    66    90           111    45     -71%       2
+C1 votes of first attempt + first 100 retries                                   63    93           117    39     -75%       2
+C2 votes of first attempt + LAST 20 retries                                     60    96           100    56     -64%       1
+C3 votes of first attempt + 20 retries spread over all sizes                    55   101           102    54     -65%       0
+C4 votes of the retries without the first attempt                               63    93           118    38     -76%       2
+D1 ties by the prior cost of the fault (cheapest first)                         54   102            99    57     -63%       2
+D2 ties by column index (no information)                                        58    98           110    46     -71%       2
+D3 ties by first attempt's oscillation count (most first)                       61    95           113    43     -72%       2
+D4 ties by summed beliefs (sign flipped on assumed faults)                      63    93           110    46     -71%       3
+G1 anchored on the guess with fewest unsatisfied checks                         67    89           116    40     -74%       2
+
+TABLE 2: how much search, for three orderings (right answers of the no-answer shots; in brackets: cheaper)
+search                                                                  A0          A1          A2
+plain solve (non-chosen columns off)                                47 (0)      63 (0)      65 (0)
++ singles of the first 10 non-chosen columns                        47 (0)      63 (1)      65 (1)
++ singles of the first 60                                           54 (0)      76 (1)      74 (1)
++ singles of the first 200                                          64 (0)      91 (1)      80 (2)
++ singles of the first 600                                          73 (0)     109 (1)      94 (2)
++ singles of the first 2000                                         80 (1)     116 (2)     101 (3)
++ ALL singles                                                       83 (1)     117 (2)     103 (3)
++ all singles, repeated up to 2 times (greedy)                      83 (1)     117 (7)     103 (5)
++ all singles, repeated up to 5 times (greedy)                      84 (2)     117 (7)     103 (6)
++ all singles + pairs of the first 10 (BP-OSD's OSD-CS 10)          83 (1)     116 (2)     103 (3)
++ all singles + pairs of the first 60 (OSD-CS 60)                   83 (1)     114 (5)     106 (3)
++ all patterns of the first 10 (OSD-E 10)                           47 (0)      64 (1)      65 (1)
+   columns: A0 CONTROL: first attempt's beliefs (BP-OSD's order); A1 votes of all attempts; A2 votes of first attempt + first 20 retries
+
+vote-ordered solve (A1): matrix 594 x 5508, rank 590; faults with at least one vote: median 300
+columns looked at until the solve is complete: median 4906, min 2862, max 5186
+columns looked at until 50% / 90% / 99% of the independent columns are found: median 1261 / 3989 / 4696
+all-singles search (A1): a single column was switched on in 128 of 134 shots; its position in the order: median 234, max 5414; patterns tried per shot: 4919
+unsatisfied checks of the best failed guess: median 3; of a typical one: median 17
+wall time in this numpy code: elimination 74 ms, all-singles search 41 ms per solve (shared machine)
+wall 590 s

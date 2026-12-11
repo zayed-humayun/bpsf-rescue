@@ -1,0 +1,1374 @@
+{
+ "code": "144",
+ "p": 0.003,
+ "shots": 20000,
+ "hard": 2506,
+ "noans": 40,
+ "work": {
+  "runs": 13.53,
+  "steps": 961.26515,
+  "wait_mean": 37.46855,
+  "wait_p99": 123.0,
+  "wait_p999": 200.0
+ },
+ "rows": {
+  "bpsf": {
+   "label": "repository BP-SF (first converged retry)",
+   "new_fail": 47,
+   "base_serial": 47,
+   "fixed": 0,
+   "broken": 0,
+   "p": 1.0,
+   "base_mincost": 46,
+   "fixed_mc": 0,
+   "broken_mc": 1,
+   "p_mc": 1.0,
+   "runs": 13.53,
+   "steps": 961.26515,
+   "extra_runs": 0.0,
+   "extra_steps": 0.0,
+   "wait_mean": 37.46855,
+   "extra_wait": 0.0,
+   "wait_p99": 123.0,
+   "wait_p999": 200.0,
+   "wait_max": 200.0,
+   "serial_runs": 1.9399,
+   "serial_steps": 122.9996,
+   "serial_extra_runs": 0.0,
+   "serial_extra_steps": 0.0,
+   "by_source": {
+    "retry": [
+     2466,
+     6
+    ],
+    "none": [
+     40,
+     40
+    ]
+   }
+  },
+  "bpsf_mincost": {
+   "label": "BP-SF, lowest-cost retry",
+   "new_fail": 46,
+   "base_serial": 47,
+   "fixed": 1,
+   "broken": 0,
+   "p": 1.0,
+   "base_mincost": 46,
+   "fixed_mc": 0,
+   "broken_mc": 0,
+   "p_mc": 1.0,
+   "runs": 13.53,
+   "steps": 961.26515,
+   "extra_runs": 0.0,
+   "extra_steps": 0.0,
+   "wait_mean": 37.46855,
+   "extra_wait": 0.0,
+   "wait_p99": 123.0,
+   "wait_p999": 200.0,
+   "wait_max": 200.0,
+   "serial_runs": 1.9399,
+   "serial_steps": 122.9996,
+   "serial_extra_runs": 0.0,
+   "serial_extra_steps": 0.0,
+   "by_source": {
+    "retry": [
+     2466,
+     5
+    ],
+    "none": [
+     40,
+     40
+    ]
+   }
+  },
+  "safe_serial_100_3_all_cost": {
+   "label": "repository BP-SF + rescue all guesses, L100, 3 rounds, cost",
+   "new_fail": 12,
+   "base_serial": 47,
+   "fixed": 35,
+   "broken": 0,
+   "p": 5.820766091346741e-11,
+   "base_mincost": 46,
+   "fixed_mc": 35,
+   "broken_mc": 1,
+   "p_mc": 1.076841726899147e-09,
+   "runs": 14.1169,
+   "steps": 1018.7707,
+   "extra_runs": 0.5869,
+   "extra_steps": 57.505550000000085,
+   "wait_mean": 38.06855,
+   "extra_wait": 0.6000000000000014,
+   "wait_p99": 123.0,
+   "wait_p999": 500.0,
+   "wait_max": 500.0,
+   "serial_runs": 2.5268,
+   "serial_steps": 180.50515,
+   "serial_extra_runs": 0.5869000000000002,
+   "serial_extra_steps": 57.505549999999985,
+   "by_source": {
+    "retry": [
+     2466,
+     6
+    ],
+    "rescue": [
+     38,
+     3
+    ],
+    "none": [
+     2,
+     2
+    ]
+   }
+  },
+  "safe_mincost_100_3_all_cost": {
+   "label": "lowest-cost BP-SF + rescue all guesses, L100, 3 rounds, cost",
+   "new_fail": 11,
+   "base_serial": 47,
+   "fixed": 36,
+   "broken": 0,
+   "p": 2.9103830456733704e-11,
+   "base_mincost": 46,
+   "fixed_mc": 35,
+   "broken_mc": 0,
+   "p_mc": 5.820766091346741e-11,
+   "runs": 14.1169,
+   "steps": 1018.7707,
+   "extra_runs": 0.5869,
+   "extra_steps": 57.505550000000085,
+   "wait_mean": 38.06855,
+   "extra_wait": 0.6000000000000014,
+   "wait_p99": 123.0,
+   "wait_p999": 500.0,
+   "wait_max": 500.0,
+   "serial_runs": 2.5268,
+   "serial_steps": 180.50515,
+   "serial_extra_runs": 0.5869000000000002,
+   "serial_extra_steps": 57.505549999999985,
+   "by_source": {
+    "retry": [
+     2466,
+     5
+    ],
+    "rescue": [
+     38,
+     3
+    ],
+    "none": [
+     2,
+     2
+    ]
+   }
+  },
+  "safe_serial_100_3_all_stage": {
+   "label": "repository BP-SF + rescue all guesses, L100, 3 rounds, stage",
+   "new_fail": 12,
+   "base_serial": 47,
+   "fixed": 35,
+   "broken": 0,
+   "p": 5.820766091346741e-11,
+   "base_mincost": 46,
+   "fixed_mc": 35,
+   "broken_mc": 1,
+   "p_mc": 1.076841726899147e-09,
+   "runs": 13.8019,
+   "steps": 988.07475,
+   "extra_runs": 0.2719000000000005,
+   "extra_steps": 26.809600000000046,
+   "wait_mean": 37.73855,
+   "extra_wait": 0.269999999999996,
+   "wait_p99": 123.0,
+   "wait_p999": 300.0,
+   "wait_max": 500.0,
+   "serial_runs": 2.2118,
+   "serial_steps": 149.8092,
+   "serial_extra_runs": 0.27190000000000025,
+   "serial_extra_steps": 26.809600000000003,
+   "by_source": {
+    "retry": [
+     2466,
+     6
+    ],
+    "rescue": [
+     38,
+     3
+    ],
+    "none": [
+     2,
+     2
+    ]
+   }
+  },
+  "safe_mincost_100_3_all_stage": {
+   "label": "lowest-cost BP-SF + rescue all guesses, L100, 3 rounds, stage",
+   "new_fail": 11,
+   "base_serial": 47,
+   "fixed": 36,
+   "broken": 0,
+   "p": 2.9103830456733704e-11,
+   "base_mincost": 46,
+   "fixed_mc": 35,
+   "broken_mc": 0,
+   "p_mc": 5.820766091346741e-11,
+   "runs": 13.8019,
+   "steps": 988.07475,
+   "extra_runs": 0.2719000000000005,
+   "extra_steps": 26.809600000000046,
+   "wait_mean": 37.73855,
+   "extra_wait": 0.269999999999996,
+   "wait_p99": 123.0,
+   "wait_p999": 300.0,
+   "wait_max": 500.0,
+   "serial_runs": 2.2118,
+   "serial_steps": 149.8092,
+   "serial_extra_runs": 0.27190000000000025,
+   "serial_extra_steps": 26.809600000000003,
+   "by_source": {
+    "retry": [
+     2466,
+     5
+    ],
+    "rescue": [
+     38,
+     3
+    ],
+    "none": [
+     2,
+     2
+    ]
+   }
+  },
+  "safe_serial_100_3_20_cost": {
+   "label": "repository BP-SF + rescue 20 guesses, L100, 3 rounds, cost",
+   "new_fail": 19,
+   "base_serial": 47,
+   "fixed": 28,
+   "broken": 0,
+   "p": 7.450580596923828e-09,
+   "base_mincost": 46,
+   "fixed_mc": 28,
+   "broken_mc": 1,
+   "p_mc": 1.1175870895385742e-07,
+   "runs": 13.64085,
+   "steps": 971.9348,
+   "extra_runs": 0.110850000000001,
+   "extra_steps": 10.669650000000047,
+   "wait_mean": 38.06855,
+   "extra_wait": 0.6000000000000014,
+   "wait_p99": 123.0,
+   "wait_p999": 500.0,
+   "wait_max": 500.0,
+   "serial_runs": 2.05075,
+   "serial_steps": 133.66925,
+   "serial_extra_runs": 0.1108499999999999,
+   "serial_extra_steps": 10.669650000000004,
+   "by_source": {
+    "retry": [
+     2466,
+     6
+    ],
+    "rescue": [
+     30,
+     2
+    ],
+    "none": [
+     10,
+     10
+    ]
+   }
+  },
+  "safe_mincost_100_3_20_cost": {
+   "label": "lowest-cost BP-SF + rescue 20 guesses, L100, 3 rounds, cost",
+   "new_fail": 18,
+   "base_serial": 47,
+   "fixed": 29,
+   "broken": 0,
+   "p": 3.725290298461914e-09,
+   "base_mincost": 46,
+   "fixed_mc": 28,
+   "broken_mc": 0,
+   "p_mc": 7.450580596923828e-09,
+   "runs": 13.64085,
+   "steps": 971.9348,
+   "extra_runs": 0.110850000000001,
+   "extra_steps": 10.669650000000047,
+   "wait_mean": 38.06855,
+   "extra_wait": 0.6000000000000014,
+   "wait_p99": 123.0,
+   "wait_p999": 500.0,
+   "wait_max": 500.0,
+   "serial_runs": 2.05075,
+   "serial_steps": 133.66925,
+   "serial_extra_runs": 0.1108499999999999,
+   "serial_extra_steps": 10.669650000000004,
+   "by_source": {
+    "retry": [
+     2466,
+     5
+    ],
+    "rescue": [
+     30,
+     2
+    ],
+    "none": [
+     10,
+     10
+    ]
+   }
+  },
+  "safe_serial_20_10_all_cost": {
+   "label": "repository BP-SF + rescue all guesses, L20, 10 rounds, cost",
+   "new_fail": 13,
+   "base_serial": 47,
+   "fixed": 34,
+   "broken": 0,
+   "p": 1.1641532182693481e-10,
+   "base_mincost": 46,
+   "fixed_mc": 34,
+   "broken_mc": 1,
+   "p_mc": 2.0954757928848267e-09,
+   "runs": 15.1392,
+   "steps": 993.0566,
+   "extra_runs": 1.6092000000000013,
+   "extra_steps": 31.791450000000054,
+   "wait_mean": 37.86855,
+   "extra_wait": 0.3999999999999986,
+   "wait_p99": 123.0,
+   "wait_p999": 400.0,
+   "wait_max": 400.0,
+   "serial_runs": 3.5491,
+   "serial_steps": 154.79105,
+   "serial_extra_runs": 1.6092000000000002,
+   "serial_extra_steps": 31.79145000000001,
+   "by_source": {
+    "retry": [
+     2466,
+     6
+    ],
+    "rescue": [
+     40,
+     6
+    ]
+   }
+  },
+  "safe_mincost_20_10_all_cost": {
+   "label": "lowest-cost BP-SF + rescue all guesses, L20, 10 rounds, cost",
+   "new_fail": 12,
+   "base_serial": 47,
+   "fixed": 35,
+   "broken": 0,
+   "p": 5.820766091346741e-11,
+   "base_mincost": 46,
+   "fixed_mc": 34,
+   "broken_mc": 0,
+   "p_mc": 1.1641532182693481e-10,
+   "runs": 15.1392,
+   "steps": 993.0566,
+   "extra_runs": 1.6092000000000013,
+   "extra_steps": 31.791450000000054,
+   "wait_mean": 37.86855,
+   "extra_wait": 0.3999999999999986,
+   "wait_p99": 123.0,
+   "wait_p999": 400.0,
+   "wait_max": 400.0,
+   "serial_runs": 3.5491,
+   "serial_steps": 154.79105,
+   "serial_extra_runs": 1.6092000000000002,
+   "serial_extra_steps": 31.79145000000001,
+   "by_source": {
+    "retry": [
+     2466,
+     5
+    ],
+    "rescue": [
+     40,
+     6
+    ]
+   }
+  },
+  "safe_serial_20_10_all_stage": {
+   "label": "repository BP-SF + rescue all guesses, L20, 10 rounds, stage",
+   "new_fail": 13,
+   "base_serial": 47,
+   "fixed": 34,
+   "broken": 0,
+   "p": 1.1641532182693481e-10,
+   "base_mincost": 46,
+   "fixed_mc": 34,
+   "broken_mc": 1,
+   "p_mc": 2.0954757928848267e-09,
+   "runs": 13.8985,
+   "steps": 968.58725,
+   "extra_runs": 0.36850000000000094,
+   "extra_steps": 7.322100000000091,
+   "wait_mean": 37.54255,
+   "extra_wait": 0.07399999999999807,
+   "wait_p99": 123.0,
+   "wait_p999": 220.02000000007683,
+   "wait_max": 300.0,
+   "serial_runs": 2.3084,
+   "serial_steps": 130.3217,
+   "serial_extra_runs": 0.3684999999999998,
+   "serial_extra_steps": 7.322099999999992,
+   "by_source": {
+    "retry": [
+     2466,
+     6
+    ],
+    "rescue": [
+     40,
+     6
+    ]
+   }
+  },
+  "safe_mincost_20_10_all_stage": {
+   "label": "lowest-cost BP-SF + rescue all guesses, L20, 10 rounds, stage",
+   "new_fail": 12,
+   "base_serial": 47,
+   "fixed": 35,
+   "broken": 0,
+   "p": 5.820766091346741e-11,
+   "base_mincost": 46,
+   "fixed_mc": 34,
+   "broken_mc": 0,
+   "p_mc": 1.1641532182693481e-10,
+   "runs": 13.8985,
+   "steps": 968.58725,
+   "extra_runs": 0.36850000000000094,
+   "extra_steps": 7.322100000000091,
+   "wait_mean": 37.54255,
+   "extra_wait": 0.07399999999999807,
+   "wait_p99": 123.0,
+   "wait_p999": 220.02000000007683,
+   "wait_max": 300.0,
+   "serial_runs": 2.3084,
+   "serial_steps": 130.3217,
+   "serial_extra_runs": 0.3684999999999998,
+   "serial_extra_steps": 7.322099999999992,
+   "by_source": {
+    "retry": [
+     2466,
+     5
+    ],
+    "rescue": [
+     40,
+     6
+    ]
+   }
+  },
+  "safe_serial_20_5_all_cost": {
+   "label": "repository BP-SF + rescue all guesses, L20, 5 rounds, cost",
+   "new_fail": 14,
+   "base_serial": 47,
+   "fixed": 33,
+   "broken": 0,
+   "p": 2.3283064365386963e-10,
+   "base_mincost": 46,
+   "fixed_mc": 33,
+   "broken_mc": 1,
+   "p_mc": 4.0745362639427185e-09,
+   "runs": 14.4671,
+   "steps": 979.7552,
+   "extra_runs": 0.9371000000000009,
+   "extra_steps": 18.490049999999997,
+   "wait_mean": 37.66855,
+   "extra_wait": 0.20000000000000284,
+   "wait_p99": 123.0,
+   "wait_p999": 300.0,
+   "wait_max": 300.0,
+   "serial_runs": 2.877,
+   "serial_steps": 141.48965,
+   "serial_extra_runs": 0.9370999999999998,
+   "serial_extra_steps": 18.49005000000001,
+   "by_source": {
+    "retry": [
+     2466,
+     6
+    ],
+    "rescue": [
+     40,
+     7
+    ]
+   }
+  },
+  "safe_mincost_20_5_all_cost": {
+   "label": "lowest-cost BP-SF + rescue all guesses, L20, 5 rounds, cost",
+   "new_fail": 13,
+   "base_serial": 47,
+   "fixed": 34,
+   "broken": 0,
+   "p": 1.1641532182693481e-10,
+   "base_mincost": 46,
+   "fixed_mc": 33,
+   "broken_mc": 0,
+   "p_mc": 2.3283064365386963e-10,
+   "runs": 14.4671,
+   "steps": 979.7552,
+   "extra_runs": 0.9371000000000009,
+   "extra_steps": 18.490049999999997,
+   "wait_mean": 37.66855,
+   "extra_wait": 0.20000000000000284,
+   "wait_p99": 123.0,
+   "wait_p999": 300.0,
+   "wait_max": 300.0,
+   "serial_runs": 2.877,
+   "serial_steps": 141.48965,
+   "serial_extra_runs": 0.9370999999999998,
+   "serial_extra_steps": 18.49005000000001,
+   "by_source": {
+    "retry": [
+     2466,
+     5
+    ],
+    "rescue": [
+     40,
+     7
+    ]
+   }
+  },
+  "safe_serial_100_1_all_cost": {
+   "label": "repository BP-SF + rescue all guesses, L100, 1 rounds, cost",
+   "new_fail": 19,
+   "base_serial": 47,
+   "fixed": 28,
+   "broken": 0,
+   "p": 7.450580596923828e-09,
+   "base_mincost": 46,
+   "fixed_mc": 28,
+   "broken_mc": 1,
+   "p_mc": 1.1175870895385742e-07,
+   "runs": 13.732,
+   "steps": 981.1232,
+   "extra_runs": 0.20199999999999996,
+   "extra_steps": 19.85805000000005,
+   "wait_mean": 37.66855,
+   "extra_wait": 0.20000000000000284,
+   "wait_p99": 123.0,
+   "wait_p999": 300.0,
+   "wait_max": 300.0,
+   "serial_runs": 2.1419,
+   "serial_steps": 142.85765,
+   "serial_extra_runs": 0.20200000000000018,
+   "serial_extra_steps": 19.858050000000006,
+   "by_source": {
+    "retry": [
+     2466,
+     6
+    ],
+    "rescue": [
+     29,
+     1
+    ],
+    "none": [
+     11,
+     11
+    ]
+   }
+  },
+  "safe_mincost_100_1_all_cost": {
+   "label": "lowest-cost BP-SF + rescue all guesses, L100, 1 rounds, cost",
+   "new_fail": 18,
+   "base_serial": 47,
+   "fixed": 29,
+   "broken": 0,
+   "p": 3.725290298461914e-09,
+   "base_mincost": 46,
+   "fixed_mc": 28,
+   "broken_mc": 0,
+   "p_mc": 7.450580596923828e-09,
+   "runs": 13.732,
+   "steps": 981.1232,
+   "extra_runs": 0.20199999999999996,
+   "extra_steps": 19.85805000000005,
+   "wait_mean": 37.66855,
+   "extra_wait": 0.20000000000000284,
+   "wait_p99": 123.0,
+   "wait_p999": 300.0,
+   "wait_max": 300.0,
+   "serial_runs": 2.1419,
+   "serial_steps": 142.85765,
+   "serial_extra_runs": 0.20200000000000018,
+   "serial_extra_steps": 19.858050000000006,
+   "by_source": {
+    "retry": [
+     2466,
+     5
+    ],
+    "rescue": [
+     29,
+     1
+    ],
+    "none": [
+     11,
+     11
+    ]
+   }
+  },
+  "early_return_100_1": {
+   "label": "EARLY-RETURN: finish 1st attempt (L100, R1); else BP-SF lowest cost; else rescue",
+   "new_fail": 12,
+   "base_serial": 47,
+   "fixed": 36,
+   "broken": 1,
+   "p": 5.529727786779404e-10,
+   "base_mincost": 46,
+   "fixed_mc": 35,
+   "broken_mc": 1,
+   "p_mc": 1.076841726899147e-09,
+   "runs": 7.2979,
+   "steps": 557.9108,
+   "extra_runs": -6.232099999999999,
+   "extra_steps": -403.35434999999995,
+   "wait_mean": 44.3404,
+   "extra_wait": 6.871850000000002,
+   "wait_p99": 221.0,
+   "wait_p999": 600.0,
+   "wait_max": 600.0,
+   "serial_runs": 2.36935,
+   "serial_steps": 163.2164,
+   "serial_extra_runs": 0.4294499999999999,
+   "serial_extra_steps": 40.21679999999999,
+   "by_source": {
+    "retry": [
+     1085,
+     5
+    ],
+    "early": [
+     1383,
+     1
+    ],
+    "rescue": [
+     36,
+     3
+    ],
+    "none": [
+     2,
+     2
+    ]
+   }
+  },
+  "early_return_100_3": {
+   "label": "EARLY-RETURN: finish 1st attempt (L100, R3); else BP-SF lowest cost; else rescue",
+   "new_fail": 13,
+   "base_serial": 47,
+   "fixed": 36,
+   "broken": 2,
+   "p": 5.398760549724102e-09,
+   "base_mincost": 46,
+   "fixed_mc": 35,
+   "broken_mc": 2,
+   "p_mc": 1.0244548320770264e-08,
+   "runs": 5.05445,
+   "steps": 385.11785,
+   "extra_runs": -8.475549999999998,
+   "extra_steps": -576.1473,
+   "wait_mean": 50.9136,
+   "extra_wait": 13.445050000000002,
+   "wait_p99": 417.0,
+   "wait_p999": 800.0,
+   "wait_max": 800.0,
+   "serial_runs": 2.2767,
+   "serial_steps": 153.41705,
+   "serial_extra_runs": 0.3368,
+   "serial_extra_steps": 30.417449999999988,
+   "by_source": {
+    "retry": [
+     624,
+     5
+    ],
+    "early": [
+     1845,
+     2
+    ],
+    "rescue": [
+     35,
+     3
+    ],
+    "none": [
+     2,
+     2
+    ]
+   }
+  },
+  "early_return_50_3": {
+   "label": "EARLY-RETURN: finish 1st attempt (L50, R3); else BP-SF lowest cost; else rescue",
+   "new_fail": 16,
+   "base_serial": 47,
+   "fixed": 36,
+   "broken": 5,
+   "p": 7.84157236921601e-07,
+   "base_mincost": 46,
+   "fixed_mc": 35,
+   "broken_mc": 5,
+   "p_mc": 1.382612026645802e-06,
+   "runs": 5.52225,
+   "steps": 412.23765,
+   "extra_runs": -8.00775,
+   "extra_steps": -549.0274999999999,
+   "wait_mean": 44.93035,
+   "extra_wait": 7.461799999999997,
+   "wait_p99": 268.0,
+   "wait_p999": 650.0,
+   "wait_max": 650.0,
+   "serial_runs": 2.29845,
+   "serial_steps": 148.56955,
+   "serial_extra_runs": 0.3585499999999999,
+   "serial_extra_steps": 25.56994999999999,
+   "by_source": {
+    "retry": [
+     722,
+     5
+    ],
+    "early": [
+     1749,
+     5
+    ],
+    "rescue": [
+     33,
+     3
+    ],
+    "none": [
+     2,
+     2
+    ]
+   }
+  },
+  "early_return_20_5": {
+   "label": "EARLY-RETURN: finish 1st attempt (L20, R5); else BP-SF lowest cost; else rescue",
+   "new_fail": 14,
+   "base_serial": 47,
+   "fixed": 36,
+   "broken": 3,
+   "p": 3.608874976634979e-08,
+   "base_mincost": 46,
+   "fixed_mc": 35,
+   "broken_mc": 3,
+   "p_mc": 6.677873898297548e-08,
+   "runs": 5.4481,
+   "steps": 392.2736,
+   "extra_runs": -8.0819,
+   "extra_steps": -568.99155,
+   "wait_mean": 41.91955,
+   "extra_wait": 4.4510000000000005,
+   "wait_p99": 215.0,
+   "wait_p999": 600.0,
+   "wait_max": 600.0,
+   "serial_runs": 2.37325,
+   "serial_steps": 145.55765,
+   "serial_extra_runs": 0.4333500000000001,
+   "serial_extra_steps": 22.558049999999994,
+   "by_source": {
+    "retry": [
+     685,
+     5
+    ],
+    "early": [
+     1784,
+     3
+    ],
+    "rescue": [
+     35,
+     3
+    ],
+    "none": [
+     2,
+     2
+    ]
+   }
+  },
+  "early_return_serial_100_1": {
+   "label": "EARLY-RETURN (L100, R1), retries picked by repository rule; rescue",
+   "new_fail": 13,
+   "base_serial": 47,
+   "fixed": 35,
+   "broken": 1,
+   "p": 1.076841726899147e-09,
+   "base_mincost": 46,
+   "fixed_mc": 35,
+   "broken_mc": 2,
+   "p_mc": 1.0244548320770264e-08,
+   "runs": 7.2979,
+   "steps": 557.9108,
+   "extra_runs": -6.232099999999999,
+   "extra_steps": -403.35434999999995,
+   "wait_mean": 44.3404,
+   "extra_wait": 6.871850000000002,
+   "wait_p99": 221.0,
+   "wait_p999": 600.0,
+   "wait_max": 600.0,
+   "serial_runs": 2.36935,
+   "serial_steps": 163.2164,
+   "serial_extra_runs": 0.4294499999999999,
+   "serial_extra_steps": 40.21679999999999,
+   "by_source": {
+    "retry": [
+     1085,
+     6
+    ],
+    "early": [
+     1383,
+     1
+    ],
+    "rescue": [
+     36,
+     3
+    ],
+    "none": [
+     2,
+     2
+    ]
+   }
+  },
+  "early_return_serial_100_3": {
+   "label": "EARLY-RETURN (L100, R3), retries picked by repository rule; rescue",
+   "new_fail": 14,
+   "base_serial": 47,
+   "fixed": 35,
+   "broken": 2,
+   "p": 1.0244548320770264e-08,
+   "base_mincost": 46,
+   "fixed_mc": 35,
+   "broken_mc": 3,
+   "p_mc": 6.677873898297548e-08,
+   "runs": 5.05445,
+   "steps": 385.11785,
+   "extra_runs": -8.475549999999998,
+   "extra_steps": -576.1473,
+   "wait_mean": 50.9136,
+   "extra_wait": 13.445050000000002,
+   "wait_p99": 417.0,
+   "wait_p999": 800.0,
+   "wait_max": 800.0,
+   "serial_runs": 2.2767,
+   "serial_steps": 153.41705,
+   "serial_extra_runs": 0.3368,
+   "serial_extra_steps": 30.417449999999988,
+   "by_source": {
+    "retry": [
+     624,
+     6
+    ],
+    "early": [
+     1845,
+     2
+    ],
+    "rescue": [
+     35,
+     3
+    ],
+    "none": [
+     2,
+     2
+    ]
+   }
+  },
+  "early_return_serial_20_5": {
+   "label": "EARLY-RETURN (L20, R5), retries picked by repository rule; rescue",
+   "new_fail": 15,
+   "base_serial": 47,
+   "fixed": 35,
+   "broken": 3,
+   "p": 6.677873898297548e-08,
+   "base_mincost": 46,
+   "fixed_mc": 35,
+   "broken_mc": 4,
+   "p_mc": 3.353161446284503e-07,
+   "runs": 5.4481,
+   "steps": 392.2736,
+   "extra_runs": -8.0819,
+   "extra_steps": -568.99155,
+   "wait_mean": 41.91955,
+   "extra_wait": 4.4510000000000005,
+   "wait_p99": 215.0,
+   "wait_p999": 600.0,
+   "wait_max": 600.0,
+   "serial_runs": 2.37325,
+   "serial_steps": 145.55765,
+   "serial_extra_runs": 0.4333500000000001,
+   "serial_extra_steps": 22.558049999999994,
+   "by_source": {
+    "retry": [
+     685,
+     6
+    ],
+    "early": [
+     1784,
+     3
+    ],
+    "rescue": [
+     35,
+     3
+    ],
+    "none": [
+     2,
+     2
+    ]
+   }
+  },
+  "pool_100_1": {
+   "label": "POOL: retries + finished 1st attempt (L100, R1), lowest cost of all; rescue",
+   "new_fail": 11,
+   "base_serial": 47,
+   "fixed": 36,
+   "broken": 0,
+   "p": 2.9103830456733704e-11,
+   "base_mincost": 46,
+   "fixed_mc": 35,
+   "broken_mc": 0,
+   "p_mc": 5.820766091346741e-11,
+   "runs": 14.2129,
+   "steps": 1022.7389,
+   "extra_runs": 0.6829000000000001,
+   "extra_steps": 61.473749999999995,
+   "wait_mean": 43.60325,
+   "extra_wait": 6.134700000000002,
+   "wait_p99": 200.0,
+   "wait_p999": 500.0,
+   "wait_max": 500.0,
+   "serial_runs": 2.6228,
+   "serial_steps": 184.47335,
+   "serial_extra_runs": 0.6828999999999998,
+   "serial_extra_steps": 61.47375000000001,
+   "by_source": {
+    "retry": [
+     2297,
+     5
+    ],
+    "early": [
+     171,
+     0
+    ],
+    "rescue": [
+     36,
+     3
+    ],
+    "none": [
+     2,
+     2
+    ]
+   }
+  },
+  "pool_100_3": {
+   "label": "POOL: retries + finished 1st attempt (L100, R3), lowest cost of all; rescue",
+   "new_fail": 11,
+   "base_serial": 47,
+   "fixed": 36,
+   "broken": 0,
+   "p": 2.9103830456733704e-11,
+   "base_mincost": 46,
+   "fixed_mc": 35,
+   "broken_mc": 0,
+   "p_mc": 5.820766091346741e-11,
+   "runs": 14.27945,
+   "steps": 1027.56145,
+   "extra_runs": 0.7494500000000013,
+   "extra_steps": 66.29629999999997,
+   "wait_mean": 50.0465,
+   "extra_wait": 12.577950000000001,
+   "wait_p99": 400.0,
+   "wait_p999": 500.0,
+   "wait_max": 500.0,
+   "serial_runs": 2.68935,
+   "serial_steps": 189.2959,
+   "serial_extra_runs": 0.7494500000000002,
+   "serial_extra_steps": 66.29629999999999,
+   "by_source": {
+    "retry": [
+     2282,
+     5
+    ],
+    "early": [
+     187,
+     0
+    ],
+    "rescue": [
+     35,
+     3
+    ],
+    "none": [
+     2,
+     2
+    ]
+   }
+  },
+  "pool_20_5": {
+   "label": "POOL: retries + finished 1st attempt (L20, R5), lowest cost of all; rescue",
+   "new_fail": 11,
+   "base_serial": 47,
+   "fixed": 36,
+   "broken": 0,
+   "p": 2.9103830456733704e-11,
+   "base_mincost": 46,
+   "fixed_mc": 35,
+   "broken_mc": 0,
+   "p_mc": 5.820766091346741e-11,
+   "runs": 14.3681,
+   "steps": 1019.12025,
+   "extra_runs": 0.8381000000000007,
+   "extra_steps": 57.85510000000011,
+   "wait_mean": 41.42565,
+   "extra_wait": 3.957099999999997,
+   "wait_p99": 200.0,
+   "wait_p999": 500.0,
+   "wait_max": 500.0,
+   "serial_runs": 2.778,
+   "serial_steps": 180.8547,
+   "serial_extra_runs": 0.8381000000000001,
+   "serial_extra_steps": 57.85510000000001,
+   "by_source": {
+    "retry": [
+     2332,
+     5
+    ],
+    "early": [
+     137,
+     0
+    ],
+    "rescue": [
+     35,
+     3
+    ],
+    "none": [
+     2,
+     2
+    ]
+   }
+  },
+  "concurrent_100_1": {
+   "label": "CONCURRENT: retries and the residual run (L100, R1) start together; stop when it converges; rescue",
+   "new_fail": 11,
+   "base_serial": 47,
+   "fixed": 36,
+   "broken": 0,
+   "p": 2.9103830456733704e-11,
+   "base_mincost": 46,
+   "fixed_mc": 35,
+   "broken_mc": 0,
+   "p_mc": 5.820766091346741e-11,
+   "runs": 14.2129,
+   "steps": 660.37785,
+   "extra_runs": 0.6829000000000001,
+   "extra_steps": -300.8873,
+   "wait_mean": 43.4448,
+   "extra_wait": 5.97625,
+   "wait_p99": 200.0,
+   "wait_p999": 500.0,
+   "wait_max": 500.0,
+   "serial_runs": 2.36935,
+   "serial_steps": 163.2164,
+   "serial_extra_runs": 0.4294499999999999,
+   "serial_extra_steps": 40.21679999999999,
+   "by_source": {
+    "retry": [
+     1668,
+     5
+    ],
+    "early": [
+     800,
+     0
+    ],
+    "rescue": [
+     36,
+     3
+    ],
+    "none": [
+     2,
+     2
+    ]
+   }
+  },
+  "concurrent_50_1": {
+   "label": "CONCURRENT: retries and the residual run (L50, R1) start together; stop when it converges; rescue",
+   "new_fail": 11,
+   "base_serial": 47,
+   "fixed": 36,
+   "broken": 0,
+   "p": 2.9103830456733704e-11,
+   "base_mincost": 46,
+   "fixed_mc": 35,
+   "broken_mc": 0,
+   "p_mc": 5.820766091346741e-11,
+   "runs": 14.22745,
+   "steps": 670.67725,
+   "extra_runs": 0.6974499999999999,
+   "extra_steps": -290.5879,
+   "wait_mean": 40.62195,
+   "extra_wait": 3.1533999999999978,
+   "wait_p99": 150.0,
+   "wait_p999": 500.0,
+   "wait_max": 500.0,
+   "serial_runs": 2.42165,
+   "serial_steps": 165.0548,
+   "serial_extra_runs": 0.4817500000000001,
+   "serial_extra_steps": 42.0552,
+   "by_source": {
+    "retry": [
+     1696,
+     5
+    ],
+    "early": [
+     771,
+     0
+    ],
+    "rescue": [
+     37,
+     3
+    ],
+    "none": [
+     2,
+     2
+    ]
+   }
+  },
+  "concurrent_20_1": {
+   "label": "CONCURRENT: retries and the residual run (L20, R1) start together; stop when it converges; rescue",
+   "new_fail": 11,
+   "base_serial": 47,
+   "fixed": 36,
+   "broken": 0,
+   "p": 2.9103830456733704e-11,
+   "base_mincost": 46,
+   "fixed_mc": 35,
+   "broken_mc": 0,
+   "p_mc": 5.820766091346741e-11,
+   "runs": 14.2422,
+   "steps": 719.88005,
+   "extra_runs": 0.712200000000001,
+   "extra_steps": -241.38509999999997,
+   "wait_mean": 38.7636,
+   "extra_wait": 1.2950499999999963,
+   "wait_p99": 122.0,
+   "wait_p999": 500.0,
+   "wait_max": 500.0,
+   "serial_runs": 2.48615,
+   "serial_steps": 168.7401,
+   "serial_extra_runs": 0.5462499999999999,
+   "serial_extra_steps": 45.74050000000001,
+   "by_source": {
+    "retry": [
+     1749,
+     5
+    ],
+    "early": [
+     717,
+     0
+    ],
+    "rescue": [
+     38,
+     3
+    ],
+    "none": [
+     2,
+     2
+    ]
+   }
+  },
+  "early_return_100_2": {
+   "label": "EARLY-RETURN (L100, R2); else BP-SF lowest cost; else rescue",
+   "new_fail": 12,
+   "base_serial": 47,
+   "fixed": 36,
+   "broken": 1,
+   "p": 5.529727786779404e-10,
+   "base_mincost": 46,
+   "fixed_mc": 35,
+   "broken_mc": 1,
+   "p_mc": 1.076841726899147e-09,
+   "runs": 5.61085,
+   "steps": 429.7394,
+   "extra_runs": -7.919149999999999,
+   "extra_steps": -531.52575,
+   "wait_mean": 48.0525,
+   "extra_wait": 10.583950000000002,
+   "wait_p99": 320.0,
+   "wait_p999": 700.0,
+   "wait_max": 700.0,
+   "serial_runs": 2.3034,
+   "serial_steps": 156.2494,
+   "serial_extra_runs": 0.36349999999999993,
+   "serial_extra_steps": 33.24980000000001,
+   "by_source": {
+    "retry": [
+     741,
+     5
+    ],
+    "early": [
+     1728,
+     1
+    ],
+    "rescue": [
+     35,
+     3
+    ],
+    "none": [
+     2,
+     2
+    ]
+   }
+  },
+  "early_return_100_1_norescue": {
+   "label": "EARLY-RETURN (L100, R1) without any rescue",
+   "new_fail": 45,
+   "base_serial": 47,
+   "fixed": 3,
+   "broken": 1,
+   "p": 0.625,
+   "base_mincost": 46,
+   "fixed_mc": 2,
+   "broken_mc": 1,
+   "p_mc": 1.0,
+   "runs": 6.7403,
+   "steps": 503.27825,
+   "extra_runs": -6.789699999999999,
+   "extra_steps": -457.98689999999993,
+   "wait_mean": 43.7704,
+   "extra_wait": 6.301850000000002,
+   "wait_p99": 221.0,
+   "wait_p999": 300.0,
+   "wait_max": 300.0,
+   "serial_runs": 1.81175,
+   "serial_steps": 108.58385,
+   "serial_extra_runs": -0.12815,
+   "serial_extra_steps": -14.415750000000003,
+   "by_source": {
+    "retry": [
+     1085,
+     5
+    ],
+    "early": [
+     1383,
+     1
+    ],
+    "none": [
+     38,
+     38
+    ]
+   }
+  },
+  "early_return_100_3_norescue": {
+   "label": "EARLY-RETURN (L100, R3) without any rescue",
+   "new_fail": 45,
+   "base_serial": 47,
+   "fixed": 4,
+   "broken": 2,
+   "p": 0.6875,
+   "base_mincost": 46,
+   "fixed_mc": 3,
+   "broken_mc": 2,
+   "p_mc": 1.0,
+   "runs": 4.51715,
+   "steps": 332.491,
+   "extra_runs": -9.01285,
+   "extra_steps": -628.77415,
+   "wait_mean": 50.3586,
+   "extra_wait": 12.890050000000002,
+   "wait_p99": 417.0,
+   "wait_p999": 500.0,
+   "wait_max": 500.0,
+   "serial_runs": 1.7394,
+   "serial_steps": 100.7902,
+   "serial_extra_runs": -0.2004999999999999,
+   "serial_extra_steps": -22.209400000000002,
+   "by_source": {
+    "retry": [
+     624,
+     5
+    ],
+    "early": [
+     1845,
+     2
+    ],
+    "none": [
+     37,
+     37
+    ]
+   }
+  },
+  "early_return_100_1_fast20": {
+   "label": "EARLY-RETURN (L100, R1) only if the residual run took <= 20 steps; rescue",
+   "new_fail": 11,
+   "base_serial": 47,
+   "fixed": 36,
+   "broken": 0,
+   "p": 2.9103830456733704e-11,
+   "base_mincost": 46,
+   "fixed_mc": 35,
+   "broken_mc": 0,
+   "p_mc": 5.820766091346741e-11,
+   "runs": 9.2622,
+   "steps": 693.8021,
+   "extra_runs": -4.267799999999999,
+   "extra_steps": -267.46304999999995,
+   "wait_mean": 44.53725,
+   "extra_wait": 7.0687,
+   "wait_p99": 221.0,
+   "wait_p999": 600.0,
+   "wait_max": 600.0,
+   "serial_runs": 2.48615,
+   "serial_steps": 173.7512,
+   "serial_extra_runs": 0.5462499999999999,
+   "serial_extra_steps": 50.75160000000001,
+   "by_source": {
+    "retry": [
+     1470,
+     5
+    ],
+    "early": [
+     996,
+     0
+    ],
+    "rescue": [
+     38,
+     3
+    ],
+    "none": [
+     2,
+     2
+    ]
+   }
+  },
+  "early_return_100_3_unsat8": {
+   "label": "EARLY-RETURN (L100, R3) only if 1st attempt left <= 8 unsatisfied checks; rescue",
+   "new_fail": 12,
+   "base_serial": 47,
+   "fixed": 36,
+   "broken": 1,
+   "p": 5.529727786779404e-10,
+   "base_mincost": 46,
+   "fixed_mc": 35,
+   "broken_mc": 1,
+   "p_mc": 1.076841726899147e-09,
+   "runs": 9.7383,
+   "steps": 729.23815,
+   "extra_runs": -3.7916999999999987,
+   "extra_steps": -232.02699999999993,
+   "wait_mean": 51.42275,
+   "extra_wait": 13.9542,
+   "wait_p99": 418.0,
+   "wait_p999": 800.0,
+   "wait_max": 800.0,
+   "serial_runs": 2.58545,
+   "serial_steps": 181.62255,
+   "serial_extra_runs": 0.6455499999999998,
+   "serial_extra_steps": 58.62294999999999,
+   "by_source": {
+    "retry": [
+     1549,
+     5
+    ],
+    "early": [
+     917,
+     1
+    ],
+    "rescue": [
+     38,
+     3
+    ],
+    "none": [
+     2,
+     2
+    ]
+   }
+  }
+ }
+}

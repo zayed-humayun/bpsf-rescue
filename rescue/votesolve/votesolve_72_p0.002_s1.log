@@ -1,0 +1,74 @@
+regenerated 38 shots, 0.19 s per shot, 2100 BP steps per shot
+FINISH on 38 shots, 0.44 s per shot
+
+code 72, p=0.002, 300,000 shots, seed 1. Ordinary BP-SF: 969 failures (repository rule), 854 (lowest-cost rule), 690 (perfect picker).
+No-answer shots (the only shots touched): 38 = 0.013% of all shots. BP-SF's own work per shot: 1.21 BP runs, 19 BP steps.
+Each line: the no-answer shots are handled by the named method. 'elsewhere' = picking rule on the shots
+that are not touched (repo = first converged retry, the repository's rule; lowcost = lowest-cost retry).
+
+                                                                              |            elsewhere: repo |                               elsewhere: lowcost
+no-answer shots handled by                                         answ right | fail         vs repo BP-SF | fail         vs repo BP-SF      vs lowcost BP-SF
+control: OSD-0, first attempt's beliefs                              38     5 |  964   -1% f5 b0 p=6.2e-02 |  849  -12% f161 b41 p=5.2e-18   -1% f5 b0 p=6.2e-02
+control: OSD + all singles, first attempt's beliefs                  38    13 |  956   -1% f13 b0 p=2.4e-04 |  841  -13% f169 b41 p=1.2e-19   -2% f13 b0 p=2.4e-04
+control: OSD-CS 10, first attempt's beliefs                          38    13 |  956   -1% f13 b0 p=2.4e-04 |  841  -13% f169 b41 p=1.2e-19   -2% f13 b0 p=2.4e-04
+vote-ordered solve, plain                                            38     9 |  960   -1% f9 b0 p=3.9e-03 |  845  -13% f165 b41 p=7.9e-19   -1% f9 b0 p=3.9e-03
+vote-ordered solve + all singles                                     38    20 |  949   -2% f20 b0 p=1.9e-06 |  834  -14% f176 b41 p=4.0e-21   -2% f20 b0 p=1.9e-06
+vote-ordered solve + all singles, first 20 retries only              38    20 |  949   -2% f20 b0 p=1.9e-06 |  834  -14% f176 b41 p=4.0e-21   -2% f20 b0 p=1.9e-06
+FINISH 1 round(s), all failed guesses                                36    13 |  956   -1% f13 b0 p=2.4e-04 |  841  -13% f169 b41 p=1.2e-19   -2% f13 b0 p=2.4e-04
+(i) FINISH 1r, vote solve plain only if FINISH has no answer         38    13 |  956   -1% f13 b0 p=2.4e-04 |  841  -13% f169 b41 p=1.2e-19   -2% f13 b0 p=2.4e-04
+(ii) cheapest of FINISH 1r and vote solve plain                      38    13 |  956   -1% f13 b0 p=2.4e-04 |  841  -13% f169 b41 p=1.2e-19   -2% f13 b0 p=2.4e-04
+(i) FINISH 1r, vote solve + all singles only if FINISH has no answer   38    14 |  955   -1% f14 b0 p=1.2e-04 |  840  -13% f170 b41 p=7.3e-20   -2% f14 b0 p=1.2e-04
+(ii) cheapest of FINISH 1r and vote solve + all singles              38    20 |  949   -2% f20 b0 p=1.9e-06 |  834  -14% f176 b41 p=4.0e-21   -2% f20 b0 p=1.9e-06
+FINISH 3 round(s), all failed guesses                                38    14 |  955   -1% f14 b0 p=1.2e-04 |  840  -13% f170 b41 p=7.3e-20   -2% f14 b0 p=1.2e-04
+FINISH 3 round(s), 20 best failed guesses                            38    14 |  955   -1% f14 b0 p=1.2e-04 |  840  -13% f170 b41 p=7.3e-20   -2% f14 b0 p=1.2e-04
+(i) FINISH 3r, vote solve plain only if FINISH has no answer         38    14 |  955   -1% f14 b0 p=1.2e-04 |  840  -13% f170 b41 p=7.3e-20   -2% f14 b0 p=1.2e-04
+(ii) cheapest of FINISH 3r and vote solve plain                      38    13 |  956   -1% f13 b0 p=2.4e-04 |  841  -13% f169 b41 p=1.2e-19   -2% f13 b0 p=2.4e-04
+(i) FINISH 3r, vote solve + all singles only if FINISH has no answer   38    14 |  955   -1% f14 b0 p=1.2e-04 |  840  -13% f170 b41 p=7.3e-20   -2% f14 b0 p=1.2e-04
+(ii) cheapest of FINISH 3r and vote solve + all singles              38    20 |  949   -2% f20 b0 p=1.9e-06 |  834  -14% f176 b41 p=4.0e-21   -2% f20 b0 p=1.9e-06
+
+(f = shots fixed, b = shots broken, p = exact paired p-value, all against the named baseline on the same shots)
+
+HEAD TO HEAD on the same shots (repository rule elsewhere): 'vote-ordered solve + all singles' against each other method
+  vs control: OSD-0, first attempt's beliefs    949 failures vs it    964  (-1.6%)  fixed 15, broken 0, p = 6.1e-05
+  vs control: OSD + all singles, first attempt's beliefs    949 failures vs it    956  (-0.7%)  fixed 7, broken 0, p = 0.0156
+  vs control: OSD-CS 10, first attempt's beliefs    949 failures vs it    956  (-0.7%)  fixed 7, broken 0, p = 0.0156
+  vs vote-ordered solve, plain        949 failures vs it    960  (-1.1%)  fixed 14, broken 3, p = 0.0127
+  vs vote-ordered solve + all singles, first 20 retries only    949 failures vs it    949  (+0.0%)  fixed 0, broken 0, p = 1
+  vs FINISH 1 round(s), all failed guesses    949 failures vs it    956  (-0.7%)  fixed 10, broken 3, p = 0.0923
+  vs (i) FINISH 1r, vote solve plain only if FINISH has no answer    949 failures vs it    956  (-0.7%)  fixed 10, broken 3, p = 0.0923
+  vs (ii) cheapest of FINISH 1r and vote solve plain    949 failures vs it    956  (-0.7%)  fixed 10, broken 3, p = 0.0923
+  vs (i) FINISH 1r, vote solve + all singles only if FINISH has n    949 failures vs it    955  (-0.6%)  fixed 9, broken 3, p = 0.146
+  vs (ii) cheapest of FINISH 1r and vote solve + all singles    949 failures vs it    949  (+0.0%)  fixed 0, broken 0, p = 1
+  vs FINISH 3 round(s), all failed guesses    949 failures vs it    955  (-0.6%)  fixed 9, broken 3, p = 0.146
+  vs FINISH 3 round(s), 20 best failed guesses    949 failures vs it    955  (-0.6%)  fixed 9, broken 3, p = 0.146
+  vs (i) FINISH 3r, vote solve plain only if FINISH has no answer    949 failures vs it    955  (-0.6%)  fixed 9, broken 3, p = 0.146
+  vs (ii) cheapest of FINISH 3r and vote solve plain    949 failures vs it    956  (-0.7%)  fixed 10, broken 3, p = 0.0923
+  vs (i) FINISH 3r, vote solve + all singles only if FINISH has n    949 failures vs it    955  (-0.6%)  fixed 9, broken 3, p = 0.146
+  vs (ii) cheapest of FINISH 3r and vote solve + all singles    949 failures vs it    949  (+0.0%)  fixed 0, broken 0, p = 1
+
+EXTRA WORK (on top of BP-SF's 1.21 runs / 19 steps per shot)
+method                                                              BP runs BP steps |    runs   steps  wait  max |  solves % of shots
+                                                                  per shot, ALL shots |           per touched shot |      linear solves
+control: OSD-0, first attempt's beliefs                               0.000     0.00 |     0.0       0     0    0 |      38     0.013%
+control: OSD + all singles, first attempt's beliefs                   0.000     0.00 |     0.0       0     0    0 |      38     0.013%
+control: OSD-CS 10, first attempt's beliefs                           0.000     0.00 |     0.0       0     0    0 |      38     0.013%
+vote-ordered solve, plain                                             0.000     0.00 |     0.0       0     0    0 |      38     0.013%
+vote-ordered solve + all singles                                      0.000     0.00 |     0.0       0     0    0 |      38     0.013%
+vote-ordered solve + all singles, first 20 retries only               0.000     0.00 |     0.0       0     0    0 |      38     0.013%
+FINISH 1 round(s), all failed guesses                                 0.003     0.23 |    21.0    1847   100  100 |       0     0.000%
+(i) FINISH 1r, vote solve plain only if FINISH has no answer          0.003     0.23 |    21.0    1847   100  100 |       2     0.001%
+(ii) cheapest of FINISH 1r and vote solve plain                       0.003     0.23 |    21.0    1847   100  100 |      38     0.013%
+(i) FINISH 1r, vote solve + all singles only if FINISH has no answer    0.003     0.23 |    21.0    1847   100  100 |       2     0.001%
+(ii) cheapest of FINISH 1r and vote solve + all singles               0.003     0.23 |    21.0    1847   100  100 |      38     0.013%
+FINISH 3 round(s), all failed guesses                                 0.007     0.57 |    52.6    4526   300  300 |       0     0.000%
+FINISH 3 round(s), 20 best failed guesses                             0.006     0.54 |    50.0    4292   300  300 |       0     0.000%
+(i) FINISH 3r, vote solve plain only if FINISH has no answer          0.007     0.57 |    52.6    4526   300  300 |       0     0.000%
+(ii) cheapest of FINISH 3r and vote solve plain                       0.007     0.57 |    52.6    4526   300  300 |      38     0.013%
+(i) FINISH 3r, vote solve + all singles only if FINISH has no answer    0.007     0.57 |    52.6    4526   300  300 |       0     0.000%
+(ii) cheapest of FINISH 3r and vote solve + all singles               0.007     0.57 |    52.6    4526   300  300 |      38     0.013%
+wait = extra waiting in BP steps per touched shot if every BP run that can run in parallel does (rounds of
+FINISH are one after the other; all runs of a round are awaited). The linear solve is not BP work: see below.
+
+LINEAR SOLVE: matrix 252 x 2232 (rank 246). Columns looked at before the solve is complete: median 1927 (min 1640, max 2035).
+Wall time in this numpy code: plain solve 23 ms, solve + all singles 51 ms (median 24 / 47 ms). One BP step takes about 0.05-0.1 ms here.
+wall 24 s

@@ -1,0 +1,10 @@
+# Versions the experiments were run with (Python 3.11). Newer versions will most likely work too.
+numpy==2.4.6
+scipy==1.17.1
+stim==1.16.0
+ldpc==2.4.1
+Cython==3.3.2
+setuptools
+matplotlib
+# optional, only for the authors' GPU decoding path:
+# cudaq-qec

@@ -1,0 +1,9 @@
+code 108: 40 no-answer shots timed, medians. One BP run of 100 steps: 42.5 ms (one step 0.425 ms).
+  count votes + sort 0.7 ms | elimination 51.4 ms | read off plain answer 0.02 ms | all-singles search 21.9 ms
+  whole solve with all singles: 74 ms = the time of about 174 BP steps (numpy code against the repository's C++ BP); matrix 594 x 5508, rank 590
+code 144: 40 no-answer shots timed, medians. One BP run of 100 steps: 85.0 ms (one step 0.850 ms).
+  count votes + sort 1.1 ms | elimination 53.1 ms | read off plain answer 0.02 ms | all-singles search 37.7 ms
+  whole solve with all singles: 92 ms = the time of about 108 BP steps (numpy code against the repository's C++ BP); matrix 936 x 8784, rank 930
+code 72: 40 no-answer shots timed, medians. One BP run of 100 steps: 30.2 ms (one step 0.302 ms).
+  count votes + sort 0.2 ms | elimination 17.6 ms | read off plain answer 0.02 ms | all-singles search 14.9 ms
+  whole solve with all singles: 33 ms = the time of about 108 BP steps (numpy code against the repository's C++ BP); matrix 252 x 2232, rank 246

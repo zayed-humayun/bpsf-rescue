@@ -1,0 +1,8 @@
+shot 93:    2.7 s  proven optimal True  cost 169.46 (true error's cost 173.99)  right class True
+shot 193:   56.4 s  proven optimal True  cost 136.11 (true error's cost 137.98)  right class True
+shot 196:    7.6 s  proven optimal True  cost 179.58 (true error's cost 180.49)  right class True
+shot 266:    2.9 s  proven optimal True  cost 99.25 (true error's cost 99.25)  right class True
+milp_108_0_4_t60: 4 shots | answer found 4 | proven optimal 4 | proven and right class 4 | any answer in right class 4
+shot 722:   14.8 s  proven optimal True  cost 272.25 (true error's cost 275.17)  right class True
+shot 812:    3.4 s  proven optimal True  cost 189.67 (true error's cost 196.76)  right class True
+milp_144_0_2_t60: 2 shots | answer found 2 | proven optimal 2 | proven and right class 2 | any answer in right class 2
